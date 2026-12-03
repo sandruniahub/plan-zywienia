@@ -9,7 +9,7 @@ plugins {
 val driveFolderId = "1X-uvGT83LFTkbLvLAJ-oYoYSihccvG-i"
 // Klucz API Google Drive – z sekretu repozytorium DRIVE_API_KEY (GitHub Actions).
 val driveApiKey = System.getenv("DRIVE_API_KEY") ?: ""
-val keystorePassword: String? = System.getenv("KEYSTORE_PASSWORD")
+val keystorePassword: String? = System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
 
 android {
     namespace = "pl.rodzina.planzywienia"
