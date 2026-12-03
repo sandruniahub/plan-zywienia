@@ -1,0 +1,138 @@
+@file:OptIn(ExperimentalMaterial3Api::class)
+
+package pl.rodzina.planzywienia.ui
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.DateRange
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.ShoppingCart
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Text
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import pl.rodzina.planzywienia.PlanViewModel
+import java.time.LocalDate
+
+private data class Zakladka(val nazwa: String, val ikona: ImageVector)
+
+private val Zakladki = listOf(
+    Zakladka("Dziś", Icons.Filled.Home),
+    Zakladka("Tydzień", Icons.Filled.DateRange),
+    Zakladka("Przepisy", Icons.AutoMirrored.Filled.List),
+    Zakladka("Zakupy", Icons.Filled.ShoppingCart),
+)
+
+@Composable
+fun AplikacjaPlan(vm: PlanViewModel) {
+    val stan by vm.stan.collectAsStateWithLifecycle()
+    var zakladka by rememberSaveable { mutableIntStateOf(0) }
+    var dzien by rememberSaveable { mutableStateOf(LocalDate.now().toString()) }
+    // Nakładki (ekrany szczegółów): przepis "id|partia", sesja (data), ustawienia.
+    var przepis by rememberSaveable { mutableStateOf<String?>(null) }
+    var sesja by rememberSaveable { mutableStateOf<String?>(null) }
+    var ustawienia by rememberSaveable { mutableStateOf(false) }
+    val snackbar = remember { SnackbarHostState() }
+
+    LaunchedEffect(stan.komunikat) {
+        stan.komunikat?.let {
+            snackbar.showSnackbar(it)
+            vm.zamknijKomunikat()
+        }
+    }
+
+    val otworzPrzepis: (String, String?) -> Unit = { id, partia -> przepis = id + "|" + (partia ?: "") }
+
+    BackHandler(enabled = przepis != null || sesja != null || ustawienia) {
+        when {
+            przepis != null -> przepis = null
+            sesja != null -> sesja = null
+            else -> ustawienia = false
+        }
+    }
+
+    val nakladka = przepis != null || sesja != null || ustawienia
+
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        snackbarHost = { SnackbarHost(snackbar) },
+        bottomBar = {
+            if (!nakladka) {
+                NavigationBar(containerColor = LocalAkcenty.current.karta) {
+                    Zakladki.forEachIndexed { i, z ->
+                        NavigationBarItem(
+                            selected = zakladka == i,
+                            onClick = {
+                                if (i == 0 && zakladka == 0) dzien = LocalDate.now().toString()
+                                zakladka = i
+                            },
+                            icon = { Icon(z.ikona, contentDescription = null) },
+                            label = { Text(z.nazwa) },
+                        )
+                    }
+                }
+            }
+        },
+    ) { wciecia ->
+        Box(Modifier.fillMaxSize().padding(wciecia)) {
+            val p = przepis
+            val s = sesja
+            when {
+                p != null -> {
+                    val (id, partia) = p.split("|", limit = 2).let { it[0] to it.getOrNull(1)?.ifBlank { null } }
+                    EkranPrzepis(stan, id, partia, onWstecz = { przepis = null }, onPrzelacz = vm::przelacz)
+                }
+                s != null -> EkranSesja(stan, s, onWstecz = { sesja = null }, onPrzepis = otworzPrzepis, onPrzelacz = vm::przelacz)
+                ustawienia -> EkranUstawienia(
+                    stan,
+                    onWstecz = { ustawienia = false },
+                    onOsoba = vm::ustawOsobe,
+                    onPowiadomienia = vm::ustawPowiadomienia,
+                    onSynchronizuj = { vm.odswiez() },
+                )
+                else -> PullToRefreshBox(
+                    isRefreshing = stan.synchronizacja,
+                    onRefresh = { vm.odswiez() },
+                    modifier = Modifier.fillMaxSize(),
+                ) {
+                    when (zakladka) {
+                        0 -> EkranDzis(
+                            stan = stan,
+                            dzien = LocalDate.parse(dzien),
+                            onDzien = { dzien = it.toString() },
+                            onOsoba = vm::ustawOsobe,
+                            onPrzelacz = vm::przelacz,
+                            onPrzepis = otworzPrzepis,
+                            onSesja = { sesja = it },
+                            onUstawienia = { ustawienia = true },
+                        )
+                        1 -> EkranTydzien(stan, onDzien = { dzien = it.toString(); zakladka = 0 }, onSesja = { sesja = it })
+                        2 -> EkranPrzepisy(stan, onPrzepis = otworzPrzepis, onSesja = { sesja = it })
+                        else -> EkranZakupy(stan)
+                    }
+                }
+            }
+        }
+    }
+}

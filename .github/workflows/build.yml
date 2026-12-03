@@ -1,0 +1,57 @@
+name: Zbuduj APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_KEY: ${{ secrets.KEYSTORE_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sprawdź pliki danych (JSON)
+        run: python3 narzedzia/waliduj.py dane/*.json app/src/main/assets/*.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Zbuduj podpisany APK
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          DRIVE_API_KEY: ${{ secrets.DRIVE_API_KEY }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: gradle --no-daemon :app:assembleRelease
+
+      - name: Nazwij plik
+        run: |
+          mkdir -p wynik
+          cp app/build/outputs/apk/release/app-release.apk "wynik/PlanZywienia-1.0.${{ github.run_number }}.apk"
+          ls -la wynik
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PlanZywienia-1.0.${{ github.run_number }}
+          path: wynik/*.apk
+
+      - name: Wydanie na GitHub (tylko z kluczem podpisu)
+        if: ${{ env.HAS_KEY == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0.${{ github.run_number }}" wynik/*.apk \
+            --title "Plan żywienia 1.0.${{ github.run_number }}" \
+            --notes "Automatyczna kompilacja z commita ${{ github.sha }}."

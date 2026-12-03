@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikona wariant B „Miska z odhaczeniem” (wybrana 3.12.2026). Rysunek w układzie 512×512
+     przeskalowany do strefy bezpiecznej ikony adaptacyjnej (66 dp z 108 dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="256"
+        android:pivotY="277"
+        android:scaleX="0.215"
+        android:scaleY="0.215"
+        android:translateX="-202"
+        android:translateY="-223">
+        <path android:fillColor="#2F6B55" android:pathData="M120,252h272c0,82 -60,140 -136,140s-136,-58 -136,-140z" />
+        <path android:fillColor="#2F6B55" android:pathData="M207,392h98a11,11 0,0 1,11 11v0a11,11 0,0 1,-11 11h-98a11,11 0,0 1,-11 -11v0a11,11 0,0 1,11 -11z" />
+        <path android:fillColor="#7FB08F" android:pathData="M208,248c-22,-50 4,-96 52,-108c6,50 -12,92 -52,108z" />
+        <path android:fillColor="#D9774B" android:pathData="M262,248c6,-56 52,-84 100,-74c-14,48 -52,76 -100,74z" />
+        <path android:fillColor="#E3B23C" android:pathData="M150,248c-8,-40 18,-70 56,-70c4,36 -18,62 -56,70z" />
+        <path
+            android:pathData="M200,312l36,34l70,-70"
+            android:strokeColor="#FAF6EF"
+            android:strokeWidth="22"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

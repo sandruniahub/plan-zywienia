@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F3E9D6</color>
+    <style name="Theme.PlanZywienia" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FAF6EF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#FAF6EF</item>
+    </style>
+</resources>
