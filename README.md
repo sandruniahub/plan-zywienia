@@ -13,7 +13,7 @@ rozmowa z Claude → „zatwierdzam” → plan_RRRR-MM-DD_vN.json (+ przepisy_v
   → folder Dysku „Plan żywienia – dane aplikacji” → telefony (sync co 6 h / przeciągnięcie w dół)
 ```
 
-- Folder danych: `1X-uvGT83LFTkbLvLAJ-oYoYSihccvG-i` (podfoldery `Archiwum`, `apk`).
+- Folder danych: `1TRMwoCQPgKjS9gqo3ZZdK_SiW-5t19FC` (podfoldery `Archiwum`, `apk`).
 - Każda zmiana planu = nowy plik z wyższym `vN` (złącze Dysku nie nadpisuje treści plików). Aplikacja bierze najwyższą wersję dla każdego tygodnia.
 - Nowa wersja aplikacji: plik `PlanZywienia-1.0.N.apk` w podfolderze `apk` → w aplikacji pojawia się baner „Pobierz”.
 - W aplikacji NIE ma danych zdrowotnych, kalorii, leków ani suplementów.
@@ -51,7 +51,7 @@ Bez `DRIVE_API_KEY` aplikacja działa wyłącznie na danych przykładowych.
    *API restrictions* = tylko **Google Drive API**.
 5. Wkleić klucz jako sekret `DRIVE_API_KEY`.
 
-Folder danych musi być udostępniony jako „Każda osoba mająca link – Przeglądający”.
+Folder danych („Plan żywienia”) musi być udostępniony jako „Każda osoba mająca link – Przeglądający” (NIE „Edytujący” – link jest zapisany w aplikacji).
 
 ## Walidacja danych
 

@@ -6,7 +6,7 @@ plugins {
 }
 
 // Folder "Plan żywienia – dane aplikacji" na Dysku Google (właścicielka: Sandra).
-val driveFolderId = "1X-uvGT83LFTkbLvLAJ-oYoYSihccvG-i"
+val driveFolderId = "1TRMwoCQPgKjS9gqo3ZZdK_SiW-5t19FC"
 // Klucz API Google Drive – z sekretu repozytorium DRIVE_API_KEY (GitHub Actions).
 val driveApiKey = System.getenv("DRIVE_API_KEY") ?: ""
 val keystorePassword: String? = System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
