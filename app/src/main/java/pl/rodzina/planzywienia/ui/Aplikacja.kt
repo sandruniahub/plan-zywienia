@@ -3,6 +3,22 @@
 package pl.rodzina.planzywienia.ui
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.Alignment
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -79,18 +95,9 @@ fun AplikacjaPlan(vm: PlanViewModel) {
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
             if (!nakladka) {
-                NavigationBar(containerColor = LocalAkcenty.current.karta) {
-                    Zakladki.forEachIndexed { i, z ->
-                        NavigationBarItem(
-                            selected = zakladka == i,
-                            onClick = {
-                                if (i == 0 && zakladka == 0) dzien = LocalDate.now().toString()
-                                zakladka = i
-                            },
-                            icon = { Icon(z.ikona, contentDescription = null) },
-                            label = { Text(z.nazwa) },
-                        )
-                    }
+                DolnyPasek(zakladka) { i ->
+                    if (i == 0 && zakladka == 0) dzien = LocalDate.now().toString()
+                    zakladka = i
                 }
             }
         },
@@ -128,11 +135,46 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                             onSesja = { sesja = it },
                             onUstawienia = { ustawienia = true },
                         )
-                        1 -> EkranTydzien(stan, onDzien = { dzien = it.toString(); zakladka = 0 }, onSesja = { sesja = it })
+                        1 -> EkranTydzien(stan, onDzien = { dzien = it.toString(); zakladka = 0 }, onSesja = { sesja = it }, onPrzepis = otworzPrzepis)
                         2 -> EkranPrzepisy(stan, onPrzepis = otworzPrzepis, onSesja = { sesja = it })
                         else -> EkranZakupy(stan)
                     }
                 }
+            }
+        }
+    }
+}
+
+/** Niski dolny pasek (od 1.0.7): ok. 56 dp zamiast 80 dp standardowego paska Material. */
+@Composable
+private fun DolnyPasek(wybrana: Int, onWybierz: (Int) -> Unit) {
+    val a = LocalAkcenty.current
+    Row(
+        Modifier.fillMaxWidth().background(a.karta).navigationBarsPadding().height(56.dp).selectableGroup(),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Zakladki.forEachIndexed { i, z ->
+            val aktywna = wybrana == i
+            Column(
+                Modifier.weight(1f).fillMaxHeight()
+                    .selectable(selected = aktywna, onClick = { onWybierz(i) }, role = Role.Tab),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center,
+            ) {
+                Box(
+                    Modifier.size(width = 52.dp, height = 28.dp)
+                        .background(if (aktywna) MaterialTheme.colorScheme.primaryContainer else Color.Transparent, RoundedCornerShape(14.dp)),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(
+                        z.ikona, contentDescription = null, modifier = Modifier.size(20.dp),
+                        tint = if (aktywna) MaterialTheme.colorScheme.onPrimaryContainer else a.tekstPomocniczy,
+                    )
+                }
+                Text(
+                    z.nazwa, style = MaterialTheme.typography.labelSmall,
+                    color = if (aktywna) MaterialTheme.colorScheme.onSurface else a.tekstPomocniczy,
+                )
             }
         }
     }

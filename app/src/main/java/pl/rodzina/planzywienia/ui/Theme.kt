@@ -23,11 +23,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import pl.rodzina.planzywienia.R
 
+// Osobne pliki dla każdej grubości (od 1.0.7) – czcionka zmienna wyświetlała się zawsze w najcieńszej odmianie.
 val Nunito = FontFamily(
-    Font(R.font.nunito_variable, FontWeight.Normal),
-    Font(R.font.nunito_variable, FontWeight.SemiBold),
-    Font(R.font.nunito_variable, FontWeight.Bold),
-    Font(R.font.nunito_variable, FontWeight.ExtraBold),
+    Font(R.font.nunito_regular, FontWeight.Normal),
+    Font(R.font.nunito_semibold, FontWeight.SemiBold),
+    Font(R.font.nunito_bold, FontWeight.Bold),
+    Font(R.font.nunito_extrabold, FontWeight.ExtraBold),
 )
 
 /** Para kolorów plakietki: tło + tekst (kontrast ≥ 4,5:1). */
