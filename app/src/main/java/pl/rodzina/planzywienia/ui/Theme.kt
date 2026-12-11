@@ -2,7 +2,11 @@
 
 package pl.rodzina.planzywienia.ui
 
+import android.app.Activity
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
@@ -129,8 +133,23 @@ private val Typografia = Typography(
 )
 
 @Composable
-fun PlanTheme(content: @Composable () -> Unit) {
-    val ciemny = isSystemInDarkTheme()
+fun PlanTheme(motyw: String = "auto", content: @Composable () -> Unit) {
+    val ciemny = when (motyw) {
+        "jasny" -> false
+        "ciemny" -> true
+        else -> isSystemInDarkTheme()
+    }
+    // Ikony paska stanu i nawigacji dopasowane do wybranego motywu (nie do ustawień telefonu).
+    val widok = LocalView.current
+    if (!widok.isInEditMode) {
+        SideEffect {
+            val okno = (widok.context as? Activity)?.window ?: return@SideEffect
+            WindowCompat.getInsetsController(okno, widok).apply {
+                isAppearanceLightStatusBars = !ciemny
+                isAppearanceLightNavigationBars = !ciemny
+            }
+        }
+    }
     androidx.compose.runtime.CompositionLocalProvider(LocalAkcenty provides if (ciemny) AkcentyCiemne else AkcentyJasne) {
         MaterialTheme(
             colorScheme = if (ciemny) Ciemny else Jasny,

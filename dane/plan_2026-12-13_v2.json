@@ -1,0 +1,852 @@
+{
+ "schemat": 1,
+ "wersja": 2,
+ "zaktualizowano": "2026-12-11T19:35:00+01:00",
+ "tydzien": {
+  "od": "2026-12-13",
+  "do": "2026-12-18",
+  "tytul": "14–18.12.2026"
+ },
+ "osoby": [
+  {
+   "id": "S",
+   "imie": "Sandra"
+  },
+  {
+   "id": "P",
+   "imie": "Patryk"
+  },
+  {
+   "id": "L",
+   "imie": "Lidzia"
+  }
+ ],
+ "sesje": [
+  {
+   "data": "2026-12-13",
+   "tytul": "Niedzielne gotowanie (od 17:00)",
+   "czas_min": 120,
+   "partie": [
+    {
+     "partia_id": "nd-A",
+     "przepis_id": "klopsiki-drobiowe-pomidor",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-14",
+      "2026-12-17",
+      "2026-12-18"
+     ],
+     "przechowywanie": "lodówka (pn) + zamrażarka (czw–pt)"
+    },
+    {
+     "partia_id": "nd-B",
+     "przepis_id": "warzywa-korzeniowe-miod",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-14",
+      "2026-12-17",
+      "2026-12-18"
+     ],
+     "przechowywanie": "lodówka (pn) + zamrażarka (czw–pt)"
+    },
+    {
+     "partia_id": "nd-C",
+     "przepis_id": "krem-dynia-marchew",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16"
+     ],
+     "przechowywanie": "lodówka"
+    },
+    {
+     "partia_id": "nd-D",
+     "przepis_id": "piers-pieczona-kanapki",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16"
+     ],
+     "przechowywanie": "lodówka"
+    }
+   ],
+   "kroki": [
+    {
+     "nr": 1,
+     "tekst": "Piekarnik 200°C. Warzywa korzeniowe pokroić, 2 blachy – piec (w międzyczasie reszta)",
+     "min": 45,
+     "przepis_id": "warzywa-korzeniowe-miod"
+    },
+    {
+     "nr": 2,
+     "tekst": "Krem z dyni: dynia, marchew, cebula – gotować do miękkości, zmiksować",
+     "min": 35,
+     "przepis_id": "krem-dynia-marchew"
+    },
+    {
+     "nr": 3,
+     "tekst": "Klopsiki: masa, 36 kulek; air fryer 180°C, 2 tury",
+     "min": 25,
+     "przepis_id": "klopsiki-drobiowe-pomidor"
+    },
+    {
+     "nr": 4,
+     "tekst": "Sos pomidorowy, włożyć klopsiki, dusić 5 min",
+     "min": 15,
+     "przepis_id": "klopsiki-drobiowe-pomidor"
+    },
+    {
+     "nr": 5,
+     "tekst": "Pierś z kurczaka do air fryera 180°C (po klopsikach), odpocząć, ostudzić",
+     "min": 30,
+     "przepis_id": "piers-pieczona-kanapki"
+    },
+    {
+     "nr": 6,
+     "tekst": "Ryż basmati 100 g (1 : 2 wody) – do nikumiso we wtorek",
+     "min": 12
+    },
+    {
+     "nr": 7,
+     "tekst": "Porcjowanie w ciągu 2 h: klopsiki + warzywa pn (lodówka), 4 pojemniki czw–pt (zamrażarka); krem 3 pojemniki; pierś w plastrach; ryż 2 porcje"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "tytul": "Piątek – dorsz",
+   "czas_min": 30,
+   "partie": [
+    {
+     "partia_id": "pt-A",
+     "przepis_id": "dorsz-ziola-airfryer",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-18"
+     ],
+     "przechowywanie": "na bieżąco"
+    },
+    {
+     "partia_id": "pt-B",
+     "przepis_id": "surowka-marchew-jablko",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-18"
+     ],
+     "przechowywanie": "na bieżąco"
+    }
+   ],
+   "kroki": [
+    {
+     "nr": 1,
+     "tekst": "Ziemniaki ok. 400 g do gotowania",
+     "min": 20
+    },
+    {
+     "nr": 2,
+     "tekst": "Dorsz z ziołami, air fryer 200°C",
+     "min": 11,
+     "przepis_id": "dorsz-ziola-airfryer"
+    },
+    {
+     "nr": 3,
+     "tekst": "Surówka z marchewki i jabłka",
+     "min": 8,
+     "przepis_id": "surowka-marchew-jablko"
+    }
+   ]
+  }
+ ],
+ "dni": [
+  {
+   "data": "2026-12-13",
+   "posilki": [],
+   "czynnosci": [
+    {
+     "rodzaj": "zakupy",
+     "tekst": "Zakupy na tydzień",
+     "osoby": [
+      "S"
+     ],
+     "godz": "9:00",
+     "opis": "Niedziela handlowa. Lista w Keep „Lista zakupów” (promocje ważne 13.12)."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Niedzielne gotowanie (ok. 2 h)",
+     "osoby": [
+      "S"
+     ],
+     "godz": "17:00",
+     "opis": "Warzywa korzeniowe w piekarniku, krem z dyni, klopsiki z sosem, pieczona pierś, ryż 100 g. Klopsiki i warzywa na czw–pt od razu do zamrażarki."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Jajecznica ze szczypiorkiem + pieczywo",
+     "porcje": {
+      "S": "2 jajka + 2 kromki",
+      "P": "3 jajka + 3 kromki",
+      "L": "2 jajka + 1–2 kromki"
+     },
+     "uwagi": "Goście (rodzice P, 2 os.): po 3 jajka + 3 kromki."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z pieczoną piersią z kurczaka + jabłko",
+     "porcje": {
+      "S": "2 kromki, pierś ok. 30 g, ogórek kiszony (jeśli w zapasie), 1 jabłko",
+      "L": "1–2 kromki z masłem, pierś ok. 25 g, słupki marchewki, 1 jabłko"
+     },
+     "przepis_id": "piers-pieczona-kanapki",
+     "partia_id": "nd-D",
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "dom",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P w domu."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Klopsiki drobiowe w sosie pomidorowym + pieczone warzywa korzeniowe + ziemniaki",
+     "porcje": {
+      "S": "4 klopsiki z sosem + ok. 150 g warzyw (termos, bez ziemniaków)",
+      "P": "4 klopsiki z sosem + ok. 170 g warzyw + ok. 150 g ziemniaków",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "klopsiki-drobiowe-pomidor",
+     "partia_id": "nd-A",
+     "uwagi": "Goście (rodzice P, 2 os.): po 5 klopsików, ok. 180 g warzyw, ok. 180 g ziemniaków. P w domu: ziemniaki ok. 700 g ugotować na świeżo."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Banan + orzechy włoskie",
+     "porcje": {
+      "S": "1 banan + 15 g orzechów",
+      "P": "1 banan + 20 g",
+      "L": "16:00, auto (taniec 16:45): 1 banan (lekko przed tańcem)"
+     },
+     "uwagi": "W domu dla P i gości (Goście (rodzice P, 2 os.)): dodatkowo pieczone jabłka z cynamonem (air fryer). L – inna pora i miejsce (zajęcia dodatkowe)."
+    },
+    {
+     "typ": "kolacja",
+     "godz": "19:15",
+     "miejsce": "dom",
+     "nazwa": "Krem z dyni hokkaido i marchewki + grzanki (L: mała kanapka)",
+     "porcje": {
+      "S": "ok. 350 ml + pestki dyni + 1 kromka (grzanki)",
+      "P": "ok. 400 ml + pestki dyni + 1–2 kromki",
+      "L": "19:00, zaraz po powrocie: mała miseczka kremu (~200 ml) + 1 grzanka"
+     },
+     "przepis_id": "krem-dynia-marchew",
+     "partia_id": "nd-C",
+     "uwagi": "Goście (rodzice P, 2 os.): po ok. 400 ml kremu + pieczywo z serem żółtym. L: kolacja mała, bez pomidorów, cytrusów, kakao i czekolady; po jedzeniu ok. 1 h w pionie (sen 20–21)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Klopsiki z sosem i warzywa zagotować, do termosu nagrzanego wrzątkiem."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek (L – pudełko do auta)",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Podwieczorek L do auta: 1 banan (lekko przed tańcem). Odbiera: Sandra."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Ziemniaki do obiadu + podgrzać klopsiki i warzywa",
+     "osoby": [
+      "P"
+     ],
+     "godz": "12:00",
+     "opis": "Ok. 700 g ziemniaków; klopsiki z sosem podgrzać do ≥74°C, warzywa w air fryerze 180°C 5–6 min."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Pieczone jabłka z cynamonem",
+     "osoby": [
+      "P"
+     ],
+     "godz": "15:15",
+     "opis": "Air fryer 180°C ok. 16 min."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Nikumiso z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "20:30",
+     "opis": "Na obiad we wtorek."
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Kanapki z serem żółtym, pieczoną piersią i rzodkiewką (L: tost z serem + kakao)",
+     "porcje": {
+      "S": "2 kromki, ser + pierś",
+      "P": "3 kromki, ser + pierś",
+      "L": "tost z 2 kromek + 2 plastry sera + kakao 200 ml"
+     },
+     "przepis_id": "piers-pieczona-kanapki",
+     "partia_id": "nd-D",
+     "uwagi": "Goście (rodzice P, 2 os.): po 3 kromki z serem i piersią."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z pieczoną piersią z kurczaka + jabłko",
+     "porcje": {
+      "S": "2 kromki, pierś ok. 30 g, ogórek kiszony (jeśli w zapasie), 1 jabłko",
+      "L": "1–2 kromki z masłem, pierś ok. 25 g, słupki marchewki, 1 jabłko"
+     },
+     "przepis_id": "piers-pieczona-kanapki",
+     "partia_id": "nd-D",
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Nikumiso (z zamrażarki) + ryż basmati",
+     "porcje": {
+      "S": "1 porcja + ok. 120 g ugotowanego ryżu",
+      "P": "1 porcja + ok. 175 g ryżu",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "nikumiso",
+     "uwagi": "Z zamrażarki; w pn wieczorem do lodówki. Ryż ugotowany w niedzielę."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Banan + orzechy włoskie",
+     "porcje": {
+      "S": "1 banan + 15 g",
+      "P": "1 banan + 20 g",
+      "L": "16:20, auto (angielski 17:00): kanapka z serem (1–2 kromki) + 1 jabłko"
+     },
+     "uwagi": "L – inna pora i miejsce (zajęcia dodatkowe)."
+    },
+    {
+     "typ": "kolacja",
+     "godz": "19:15",
+     "miejsce": "dom",
+     "nazwa": "Krem z dyni hokkaido i marchewki + grzanki (L: mała kanapka)",
+     "porcje": {
+      "S": "ok. 350 ml + pestki dyni + 1 kromka (grzanki)",
+      "P": "ok. 400 ml + pestki dyni + 1–2 kromki",
+      "L": "19:00, zaraz po powrocie: mała miseczka kremu (~200 ml)"
+     },
+     "przepis_id": "krem-dynia-marchew",
+     "partia_id": "nd-C",
+     "uwagi": "L: kolacja mała, bez pomidorów, cytrusów, kakao i czekolady; po jedzeniu ok. 1 h w pionie (sen 20–21)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Nikumiso zagotować, z ryżem do nagrzanego termosu."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek (L – pudełko do auta)",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Podwieczorek L do auta: kanapka z serem (1–2 kromki) + 1 jabłko. Odbiera: Patryk."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Kurczak z pęczakiem z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "20:30",
+     "opis": "Na obiad w środę."
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-16",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Serek wiejski z rzodkiewką + pieczywo (L: tost z serem + kakao)",
+     "porcje": {
+      "S": "serek 150 g + rzodkiewka + 2 kromki",
+      "P": "serek 200 g + rzodkiewka + 3 kromki",
+      "L": "tost z 2 kromek + 2 plastry sera + kakao 200 ml"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z pieczoną piersią z kurczaka + jabłko",
+     "porcje": {
+      "S": "2 kromki, pierś ok. 30 g, ogórek kiszony (jeśli w zapasie), 1 jabłko",
+      "L": "1–2 kromki z masłem, pierś ok. 25 g, słupki marchewki, 1 jabłko"
+     },
+     "przepis_id": "piers-pieczona-kanapki",
+     "partia_id": "nd-D",
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Kurczak w sosie musztardowo-miodowym z pęczakiem (z zamrażarki)",
+     "porcje": {
+      "S": "1 porcja",
+      "P": "1 porcja",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "kurczak-musztardowy-por",
+     "uwagi": "Z zamrażarki; we wt wieczorem do lodówki."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "16:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Jabłko + masło orzechowe",
+     "porcje": {
+      "S": "1 jabłko + 1 łyżka",
+      "P": "1 jabłko + 1 łyżka",
+      "L": "16:00, auto (taniec 16:45): 1 jabłko w plasterkach + 1 łyżeczka masła orzechowego"
+     },
+     "uwagi": "L – inna pora i miejsce (zajęcia dodatkowe)."
+    },
+    {
+     "typ": "kolacja",
+     "godz": "20:15",
+     "miejsce": "dom",
+     "nazwa": "Krem z dyni hokkaido i marchewki + grzanki (L: mała kanapka)",
+     "porcje": {
+      "S": "ok. 350 ml + pestki dyni + 1 kromka (grzanki)",
+      "P": "ok. 400 ml + pestki dyni + 1–2 kromki",
+      "L": "19:00, zaraz po powrocie: mała miseczka kremu (~200 ml)"
+     },
+     "przepis_id": "krem-dynia-marchew",
+     "partia_id": "nd-C",
+     "uwagi": "L: kolacja mała, bez pomidorów, cytrusów, kakao i czekolady; po jedzeniu ok. 1 h w pionie (sen 20–21)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Kurczak z pęczakiem zagotować z 1–2 łyżkami wody, do nagrzanego termosu."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek (L – pudełko do auta)",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Podwieczorek L do auta: 1 jabłko w plasterkach + 1 łyżeczka masła orzechowego. Odbiera: Patryk."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Spaghetti (S, P) i klopsiki na czwartek z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "20:30"
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Serek wiejski z rzodkiewką + pieczywo (L: tost z serem + kakao)",
+     "porcje": {
+      "S": "serek 150 g + rzodkiewka + 2 kromki",
+      "P": "serek 200 g + rzodkiewka + 3 kromki",
+      "L": "tost z 2 kromek + 2 plastry sera + kakao 200 ml"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z serem żółtym light + gruszka",
+     "porcje": {
+      "S": "2 kromki, 2 plastry sera, 1 gruszka",
+      "L": "1–2 kromki z masłem, 2 plastry sera, słupki marchewki, 1 gruszka"
+     },
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + banan)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + banan ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Klopsiki drobiowe w sosie pomidorowym + pieczone warzywa korzeniowe",
+     "porcje": {
+      "S": "4 klopsiki z sosem + ok. 150 g warzyw",
+      "P": "4 klopsiki z sosem + ok. 170 g warzyw",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "klopsiki-drobiowe-pomidor",
+     "partia_id": "nd-A",
+     "uwagi": "Porcja z zamrażarki (rozmrażana w lodówce)."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Jabłko + masło orzechowe",
+     "porcje": {
+      "S": "1 jabłko + 1 łyżka",
+      "P": "1 jabłko + 1 łyżka",
+      "L": "16:20, auto (angielski 17:00): kanapka z serem (1–2 kromki) + 1 gruszka"
+     },
+     "uwagi": "L – inna pora i miejsce (zajęcia dodatkowe)."
+    },
+    {
+     "typ": "kolacja",
+     "godz": "18:45",
+     "miejsce": "dom",
+     "nazwa": "Spaghetti bolognese (sos z zamrażarki) – S, P; L: tost z serem",
+     "porcje": {
+      "S": "1 porcja sosu + 50 g suchego makaronu",
+      "P": "1 porcja sosu + 60 g makaronu",
+      "L": "19:00, zaraz po powrocie: ½ kanapki z serem (bez spaghetti i sosu pomidorowego)"
+     },
+     "przepis_id": "bolognese-warzywa",
+     "uwagi": "L: kolacja mała, bez pomidorów, cytrusów, kakao i czekolady; po jedzeniu ok. 1 h w pionie (sen 20–21)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Klopsiki z sosem i warzywa zagotować, do nagrzanego termosu."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek (L – pudełko do auta)",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Podwieczorek L do auta: kanapka z serem (1–2 kromki) + 1 gruszka. Odbiera: Sandra."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Klopsiki na piątek i dorsz z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "6:30"
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Ugotować makaron do spaghetti",
+     "osoby": [],
+     "godz": "18:20",
+     "opis": "Ok. 110 g suchego; sos podgrzać do parowania."
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Jajecznica ze szczypiorkiem + pieczywo",
+     "porcje": {
+      "S": "2 jajka + 2 kromki",
+      "P": "3 jajka + 3 kromki",
+      "L": "2 jajka + 1–2 kromki"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z serem żółtym light + gruszka",
+     "porcje": {
+      "S": "2 kromki, 2 plastry sera, 1 gruszka",
+      "L": "1–2 kromki z masłem, 2 plastry sera, słupki marchewki, 1 gruszka"
+     },
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + banan)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + banan ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Klopsiki drobiowe w sosie pomidorowym + pieczone warzywa korzeniowe",
+     "porcje": {
+      "S": "4 klopsiki z sosem + ok. 150 g warzyw",
+      "P": "4 klopsiki z sosem + ok. 170 g warzyw",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "klopsiki-drobiowe-pomidor",
+     "partia_id": "nd-A",
+     "uwagi": "Porcja z zamrażarki (rozmrażana w lodówce)."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Gruszka + 2 kostki gorzkiej czekolady",
+     "porcje": {
+      "S": "1 gruszka + 2 kostki",
+      "P": "1 gruszka + 2 kostki",
+      "L": "15:15, dom (basen 17:45): tost z 2 kromek + 2 plastry sera + 1 gruszka (ciepły posiłek przed basenem)"
+     },
+     "uwagi": "L – inna pora i miejsce (zajęcia dodatkowe)."
+    },
+    {
+     "typ": "kolacja",
+     "godz": "18:30",
+     "miejsce": "dom",
+     "nazwa": "Dorsz z ziołami z air fryera + ziemniaki + surówka z marchewki i jabłka",
+     "porcje": {
+      "S": "dorsz ok. 140 g (surowy) + ziemniaki 150 g + surówka 100 g",
+      "P": "dorsz ok. 160 g + ziemniaki 180 g + surówka 100 g",
+      "L": "19:15, zaraz po powrocie: kilka łyżek dorsza (~40 g, bez cytryny) + 1 mały ziemniak, bez surówki"
+     },
+     "przepis_id": "dorsz-ziola-airfryer",
+     "partia_id": "pt-A",
+     "uwagi": "L: kolacja mała, bez pomidorów, cytrusów, kakao i czekolady; po jedzeniu ok. 1 h w pionie (sen 20–21)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Klopsiki z sosem i warzywa zagotować, do nagrzanego termosu."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05"
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Dorsz + ziemniaki + surówka",
+     "osoby": [],
+     "godz": "17:50",
+     "opis": "Ziemniaki 20 min; dorsz air fryer 200°C 11 min; surówka z marchewki i jabłka."
+    }
+   ]
+  }
+ ],
+ "zakupy": {
+  "keep_url": "https://keep.google.com/",
+  "dzialy": [
+   {
+    "nazwa": "Mięso i ryby",
+    "pozycje": [
+     "Mięso mielone z kurczaka Rzeźnik – 3 × 400 g – LIDL 9,99 zł/opak. (limit 3 na paragon) – na klopsiki",
+     "Dorsz mrożony filet bez skóry – 1 opak. ~475 g – BIEDRONKA Marinero 34,99 zł (lub LIDL – promocja na wszystkie ryby mrożone; porównać cenę/kg)"
+    ]
+   },
+   {
+    "nazwa": "Nabiał i jaja",
+    "pozycje": [
+     "Jaja M – 30 szt. (potrzeba ok. 21; sprawdź zapas)",
+     "Ser żółty light w plastrach – 3 × 150 g",
+     "Serek wiejski lekki – 4 × 200 g",
+     "Jogurt naturalny 2% – ok. 500 g (koktajle P)",
+     "Mleko 2% – 2 l (kakao L, koktajle)",
+     "Masło (sprawdź zapas) – BIEDRONKA 3 × 200 g 5,97 zł z kartą / LIDL Pilos 3 × 200 g 5,97 zł z kuponem"
+    ]
+   },
+   {
+    "nazwa": "Pieczywo i zboża",
+    "pozycje": [
+     "Chleb żytni razowy – 4 bochenki ~2,4 kg (1 pokroić i zamrozić)",
+     "Spaghetti pełnoziarniste – sprawdź zapas (potrzeba ok. 110 g)",
+     "Ryż basmati – sprawdź zapas (potrzeba 100 g)",
+     "Płatki owsiane błyskawiczne – sprawdź zapas (potrzeba 50 g)"
+    ]
+   },
+   {
+    "nazwa": "Przetwory",
+    "pozycje": [
+     "Passata – 1 butelka ~700 g (sprawdź, czy nie została)",
+     "Koncentrat pomidorowy – sprawdź zapas",
+     "Ogórki kiszone – tylko dla S, jeśli zostały z zeszłego tygodnia"
+    ]
+   },
+   {
+    "nazwa": "Warzywa",
+    "pozycje": [
+     "Ziemniaki – 2 kg – BIEDRONKA 0,99 zł/kg (lub LIDL 1,99 zł/kg)",
+     "Dynia hokkaido – 2 średnie (~1,8 kg)",
+     "Marchew – 1,5 kg",
+     "Seler korzeniowy – 1 (~500 g)",
+     "Pietruszka korzeń – 400 g",
+     "Buraki – 400 g",
+     "Cebula czerwona – 2 szt.",
+     "Cebula żółta – 2 szt. (sprawdź zapas)",
+     "Czosnek – 1 główka (sprawdź zapas)",
+     "Rzodkiewka – 2 pęczki",
+     "Szczypiorek – 1 pęczek (połowę zamrozić na piątek)",
+     "Cytryna – 1 szt. – BIEDRONKA/LIDL 4,99 zł/kg (13.12)"
+    ]
+   },
+   {
+    "nazwa": "Owoce i orzechy",
+    "pozycje": [
+     "Jabłka – 2,5 kg – BIEDRONKA Jonagold / LIDL Szampion 2,99 zł/kg",
+     "Gruszki konferencja – 1,3 kg (~7 szt.) – BIEDRONKA 4,99 zł/kg",
+     "Banany – ~1,8 kg (10 szt.) – BIEDRONKA 2,99 zł/kg (limit 2 kg)",
+     "Kaki – 3 szt. – LIDL 2 szt. 4,99 zł (+ gratis na kupon)",
+     "Orzechy włoskie – 150 g (sprawdź zapas)",
+     "Pestki dyni – 30 g (sprawdź zapas)",
+     "Masło orzechowe 100% – sprawdź zapas (potrzeba ~90 g)",
+     "Czekolada gorzka 70% – sprawdź zapas"
+    ]
+   },
+   {
+    "nazwa": "Inne",
+    "pozycje": [
+     "Olej rzepakowy – BIEDRONKA Kujawski 3 l 12,89 zł (jeśli kończy się zapas)",
+     "Kakao naturalne, miód – sprawdź zapas",
+     "Przyprawy: majeranek, rozmaryn, oregano, bazylia, cynamon, gałka muszkatołowa, papryka słodka, czosnek granulowany (sprawdź zapas)"
+    ]
+   }
+  ]
+ }
+}

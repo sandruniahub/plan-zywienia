@@ -21,6 +21,7 @@ data class UiState(
     val komunikat: String? = null,
     val ostatniaSynchronizacja: Long = 0L,
     val powiadomienia: Boolean = true,
+    val motyw: String = "auto",
 )
 
 class PlanViewModel(app: Application) : AndroidViewModel(app) {
@@ -34,6 +35,7 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
             odhaczone = prefs.odhaczone,
             ostatniaSynchronizacja = prefs.ostatniaSynchronizacja,
             powiadomienia = prefs.powiadomienia,
+            motyw = prefs.motyw,
         )
     )
     val stan: StateFlow<UiState> = _stan.asStateFlow()
@@ -85,6 +87,11 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
         prefs.powiadomienia = wl
         _stan.update { it.copy(powiadomienia = wl) }
         Przypomnienia.zaplanuj(getApplication())
+    }
+
+    fun ustawMotyw(m: String) {
+        prefs.motyw = m
+        _stan.update { it.copy(motyw = m) }
     }
 
     fun zamknijKomunikat() = _stan.update { it.copy(komunikat = null) }

@@ -1,0 +1,2295 @@
+{
+ "schemat": 1,
+ "wersja": 4,
+ "przepisy": [
+  {
+   "id": "kotlety-papryka-kukurydza",
+   "nazwa": "Kotlety z papryką i kukurydzą",
+   "zrodlo": "Bareła, Bento #34, s. 202",
+   "porcje_bazowe": 2,
+   "czas_min": 25,
+   "skladniki": [
+    {
+     "nazwa": "pierś z kurczaka",
+     "ilosc": 250,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "papryka czerwona (poza sezonem mrożona lub tarta marchew)",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "cebula biała",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "kukurydza",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "szczypiorek",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "natka pietruszki",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "musztarda dijon pikantna",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "czubryca czerwona",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "jajka",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "mąka ziemniaczana",
+     "ilosc": 2.5,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 2,
+     "jednostka": "łyżeczki"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Kurczaka i paprykę pokroić w drobną kostkę, cebulę w kostkę, czosnek posiekać."
+    },
+    {
+     "tekst": "Cebulę zeszklić na 2 łyżeczkach oleju i ostudzić.",
+     "min": 5
+    },
+    {
+     "tekst": "Wymieszać mięso z czosnkiem, papryką, kukurydzą, ziołami, musztardą i cebulą; doprawić czubrycą i pieprzem."
+    },
+    {
+     "tekst": "Wmieszać roztrzepane jajka i mąkę ziemniaczaną."
+    },
+    {
+     "tekst": "Formować małe placki; piec w air fryerze 180°C posmarowane olejem (lub smażyć na małym ogniu na minimum tłuszczu).",
+     "min": 12
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; można mrozić. Na zimno lub podgrzane.",
+   "nasze_zmiany": "Air fryer zamiast smażenia; papryka poza sezonem – mrożona/pieczona albo tarta marchew.",
+   "temp_kontrola": "Drób: 74°C w środku (termometr z sondą); przy podgrzewaniu też do 74°C.",
+   "znaczniki": [
+    "lunchbox",
+    "mrozenie",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "surowka-kiszona-kapusta",
+   "nazwa": "Surówka z kiszonej kapusty i marchewki",
+   "zrodlo": "Bareła, Bento #34, s. 205",
+   "porcje_bazowe": 2,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "kapusta kiszona",
+     "ilosc": 250,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "marchew mała",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "cebulka mała",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "olej rzepakowy tłoczony na zimno",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "pieprz",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Kapustę odcisnąć i pokroić, marchew zetrzeć na drobnych oczkach, cebulę posiekać."
+    },
+    {
+     "tekst": "Wymieszać, doprawić pieprzem (cukier można pominąć), polać olejem."
+    }
+   ],
+   "przechowywanie": "Zamknięty pojemnik, lodówka do 5 dni.",
+   "nasze_zmiany": "Bez cukru. Olej liczony jako tłuszcz posiłku.",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "klopsiki-azjatyckie",
+   "nazwa": "Azjatyckie klopsiki",
+   "zrodlo": "Bareła, Bento #35, s. 206",
+   "porcje_bazowe": 2,
+   "czas_min": 25,
+   "skladniki": [
+    {
+     "nazwa": "mielona pierś z indyka lub kurczaka",
+     "ilosc": 300,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "szalotka",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "imbir drobno posiekany",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "chili",
+     "jednostka": "kawałek",
+     "uwagi": "pominąć dla Lidzi"
+    },
+    {
+     "nazwa": "żółtko",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "sezam prażony",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu)",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "cukier brązowy lub miód",
+     "ilosc": 0.5,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "mąka ziemniaczana",
+     "ilosc": 0.25,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Do mięsa dodać posiekany czosnek, szalotkę, imbir, (chili), pieprz i żółtko; wyrobić."
+    },
+    {
+     "tekst": "Mokrymi dłońmi formować klopsiki."
+    },
+    {
+     "tekst": "Piec w air fryerze 180°C (lub smażyć na 1 łyżce oleju, potem chwilę pod przykryciem).",
+     "min": 12
+    },
+    {
+     "tekst": "Składniki sosu wymieszać, mąkę rozprowadzić w odrobinie wody; zagotować do zgęstnienia i obtoczyć klopsiki.",
+     "min": 3
+    },
+    {
+     "tekst": "Po ostudzeniu posypać sezamem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 2 dni; mrożenie – tak (z sosem lub bez).",
+   "nasze_zmiany": "Mielona pierś zamiast mięsa ze skórą; mirin → ocet ryżowy; cukier o połowę; air fryer.",
+   "temp_kontrola": "Drób: 74°C w środku (termometr z sondą); przy podgrzewaniu też do 74°C.",
+   "znaczniki": [
+    "termos",
+    "mrozenie",
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "kurczak-w-ciescie",
+   "nazwa": "Kurczak w cieście",
+   "zrodlo": "Bareła, Bento #39, s. 220",
+   "porcje_bazowe": 2,
+   "czas_min": 25,
+   "skladniki": [
+    {
+     "nazwa": "polędwiczki z kurczaka",
+     "ilosc": 250,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "dymka ze szczypiorem",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "mąka pszenna",
+     "ilosc": 60,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "woda lub mleko",
+     "ilosc": 50,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "jajko",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "oregano suszone",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "tymianek suszony",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "papryka ostra",
+     "ilosc": 0.25,
+     "jednostka": "łyżeczki",
+     "uwagi": "pominąć dla Lidzi"
+    },
+    {
+     "nazwa": "natka pietruszki",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "olej (spray)",
+     "jednostka": "do posmarowania"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Mięso pokroić w paski, lekko posolić; dymkę posiekać."
+    },
+    {
+     "tekst": "Mąkę wymieszać z wodą/mlekiem i jajkiem, dodać przyprawy, dymkę i natkę."
+    },
+    {
+     "tekst": "Paski zanurzać w cieście, spryskać olejem i piec w air fryerze 190–200°C, w połowie obrócić.",
+     "min": 12
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; mrożenie możliwe (odświeżyć w air fryerze).",
+   "nasze_zmiany": "Air fryer zamiast smażenia w oleju.",
+   "temp_kontrola": "Drób: 74°C w środku (termometr z sondą); przy podgrzewaniu też do 74°C.",
+   "znaczniki": [
+    "lunchbox",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "ryz-cebula-soczewica",
+   "nazwa": "Ryż z cebulą i soczewicą",
+   "zrodlo": "Bareła, Bento #39, s. 222",
+   "porcje_bazowe": 2,
+   "czas_min": 40,
+   "skladniki": [
+    {
+     "nazwa": "ryż brązowy lub basmati, ugotowany",
+     "ilosc": 1.25,
+     "jednostka": "szklanki"
+    },
+    {
+     "nazwa": "soczewica brązowa/zielona, ugotowana",
+     "ilosc": 1,
+     "jednostka": "szklanka",
+     "uwagi": "więcej niż w oryginale"
+    },
+    {
+     "nazwa": "cebula czerwona",
+     "ilosc": 3,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "ocet balsamiczny ciemny",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Cebule pokroić w piórka i dusić na oleju na małym ogniu, mieszając, aż się skarmelizują.",
+     "min": 25
+    },
+    {
+     "tekst": "Wlać ocet, dodać ryż i soczewicę, wymieszać, doprawić solą i pieprzem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; mrożenie – tak. Na zimno lub ciepło.",
+   "nasze_zmiany": "Soczewica ~1:1 z ryżem, ryż brązowy/basmati, bez cukru.",
+   "znaczniki": [
+    "termos",
+    "mrozenie",
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "marchewka-glazurowana",
+   "nazwa": "Glazurowana marchewka",
+   "zrodlo": "Bareła, Bento #39, s. 223",
+   "porcje_bazowe": 2,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "marchew",
+     "ilosc": 300,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "olej rzepakowy (zamiast masła klarowanego)",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "tymianek",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "miód",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Marchew pokroić w kawałki ok. 1 cm i ugotować w lekko osolonej wodzie do miękkości.",
+     "min": 10
+    },
+    {
+     "tekst": "Na oleju podsmażyć tymianek, dodać marchew na 2–3 min, doprawić, dodać miód i smażyć jeszcze ok. 2 min.",
+     "min": 5
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni.",
+   "nasze_zmiany": "Olej zamiast masła klarowanego.",
+   "znaczniki": [
+    "termos",
+    "lunchbox",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "chimichurri",
+   "nazwa": "Chimichurri",
+   "zrodlo": "Bareła, Bento #42, s. 234",
+   "porcje_bazowe": 5,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "natka pietruszki posiekana",
+     "ilosc": 0.5,
+     "jednostka": "szklanki"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 2,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "chili (łagodnie)",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "ocet z czerwonego wina",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "sok z cytryny",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "oliwa",
+     "ilosc": 60,
+     "jednostka": "ml"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Czosnek utrzeć na pastę, chili bez pestek posiekać."
+    },
+    {
+     "tekst": "Natkę wymieszać z czosnkiem, chili, octem, sokiem z cytryny i oliwą; doprawić."
+    },
+    {
+     "tekst": "Przełożyć do słoika i odstawić na kilka godzin do lodówki."
+    }
+   ],
+   "przechowywanie": "Zakręcony słoik, lodówka do 5 dni.",
+   "nasze_zmiany": "Dawkować łyżeczką – ok. 1 łyżka na porcję.",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "kasza-jaglana-pomidorowa",
+   "nazwa": "Pomidorowa kasza jaglana",
+   "zrodlo": "Bareła, Bento #42, s. 235",
+   "porcje_bazowe": 2,
+   "czas_min": 15,
+   "skladniki": [
+    {
+     "nazwa": "kasza jaglana ugotowana na sypko",
+     "ilosc": 2,
+     "jednostka": "szklanki"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 3,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "chili",
+     "jednostka": "kawałek",
+     "uwagi": "opcjonalnie"
+    },
+    {
+     "nazwa": "koncentrat pomidorowy",
+     "ilosc": 3,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "oliwki",
+     "ilosc": 12,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "feta z mleka pasteryzowanego",
+     "jednostka": "trochę",
+     "uwagi": "opcjonalnie"
+    },
+    {
+     "nazwa": "natka lub bazylia",
+     "jednostka": "do posypania"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Cebulę w kostkę, czosnek i chili posiekać, oliwki w plasterki."
+    },
+    {
+     "tekst": "Podsmażyć cebulę, czosnek i chili na oleju.",
+     "min": 5
+    },
+    {
+     "tekst": "Dodać koncentrat na 1 min, wmieszać kaszę, doprawić, dodać oliwki i podgrzać.",
+     "min": 3
+    },
+    {
+     "tekst": "Ser i zioła dodać przed podaniem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; ser i zioła dodawać na bieżąco.",
+   "nasze_zmiany": "Feta tylko z mleka pasteryzowanego, mała ilość lub bez; bazylia poza sezonem → natka.",
+   "znaczniki": [
+    "termos",
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "tofu-teriyaki",
+   "nazwa": "Tofu teriyaki (lub kurczak teriyaki)",
+   "zrodlo": "Bareła, Bento #47, s. 246",
+   "porcje_bazowe": 2,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "tofu naturalne (lub pierś z kurczaka w kostce)",
+     "ilosc": 190,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "imbir drobno pokrojony",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "sezam prażony",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 2,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 4,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy lub sok z limonki",
+     "ilosc": 3,
+     "jednostka": "łyżki",
+     "uwagi": "zamiast mirinu i sake",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "melasa lub brązowy cukier",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Tofu mocno odcisnąć w ręczniku papierowym, pokroić w kostkę; składniki sosu wymieszać."
+    },
+    {
+     "tekst": "Tofu smażyć na oleju na złoto.",
+     "min": 6
+    },
+    {
+     "tekst": "Dodać czosnek i imbir na 30–45 s, wlać sos i gotować do zgęstnienia.",
+     "min": 4
+    },
+    {
+     "tekst": "Posypać sezamem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni. Podawać podgrzane.",
+   "nasze_zmiany": "Bez sake; mirin → ocet ryżowy; słodzidło maks. 1 łyżka; sos sojowy o obniżonej soli. Do tego warzywa z parowaru.",
+   "temp_kontrola": "Przy wersji z kurczakiem: 74°C w środku.",
+   "znaczniki": [
+    "termos"
+   ]
+  },
+  {
+   "id": "pasta-z-burakow",
+   "nazwa": "Pasta z buraków z ogórkiem",
+   "zrodlo": "Bareła, Bento #49, s. 256",
+   "porcje_bazowe": 2,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "burak pieczony lub gotowany",
+     "ilosc": 200,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "chrzan ze słoika",
+     "ilosc": 2.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "sok z cytryny",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "słonecznik łuskany",
+     "ilosc": 0.5,
+     "jednostka": "szklanki",
+     "uwagi": "namoczyć 30 min"
+    },
+    {
+     "nazwa": "ogórek kiszony lub konserwowy",
+     "ilosc": 1.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "czarnuszka",
+     "jednostka": "do posypania"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Słonecznik namoczyć i odcedzić.",
+     "min": 30
+    },
+    {
+     "tekst": "Zblendować burak, chrzan, sok z cytryny, słonecznik i sól na gładko."
+    },
+    {
+     "tekst": "Ogórki posiekać, odcisnąć i wmieszać; posypać czarnuszką."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; barwi plastik – pojemnik szklany. Pieczywo pakować osobno.",
+   "nasze_zmiany": "Ogórek kiszony zamiast konserwowego; buraki piec w niedzielę razem z innymi warzywami.",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "placuszki-kukurydza",
+   "nazwa": "Placuszki z indykiem i kukurydzą",
+   "zrodlo": "Bareła, Bento #49, s. 258 (zmienione)",
+   "porcje_bazowe": 2,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "mąka pełnoziarnista lub owsiana",
+     "ilosc": 0.75,
+     "jednostka": "szklanki"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 0.5,
+     "jednostka": "szklanki"
+    },
+    {
+     "nazwa": "jajko",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "szczypiorek",
+     "ilosc": 4,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "pieczony indyk z niedzieli (zamiast szynki)",
+     "ilosc": 50,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "kukurydza odsączona",
+     "ilosc": 60,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "tarta marchew lub szpinak mrożony",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Mąkę, wodę, jajko, sól i pieprz wymieszać trzepaczką."
+    },
+    {
+     "tekst": "Dodać szczypior, czosnek, indyka w kostce, kukurydzę i warzywa."
+    },
+    {
+     "tekst": "Smażyć małe placuszki na małym ogniu z obu stron.",
+     "min": 8
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; mrożenie – tak.",
+   "nasze_zmiany": "Mąka pełnoziarnista/owsiana, pieczony indyk zamiast szynki, dodatkowe warzywa, bez chili dla Lidzi.",
+   "znaczniki": [
+    "lunchbox",
+    "mrozenie",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "jajka-marynowane",
+   "nazwa": "Jajka marynowane",
+   "zrodlo": "Bareła, Bento #51, s. 264",
+   "porcje_bazowe": 2,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "jajka",
+     "ilosc": 4,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 4,
+     "jednostka": "łyżki",
+     "grupa": "Marynata"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 4,
+     "jednostka": "łyżki",
+     "grupa": "Marynata"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu)",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Marynata"
+    },
+    {
+     "nazwa": "cukier",
+     "ilosc": 1,
+     "jednostka": "łyżeczka",
+     "grupa": "Marynata"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Jajka ugotować na twardo – 10 min od zawrzenia (żółtko całkowicie ścięte).",
+     "min": 10
+    },
+    {
+     "tekst": "Przełożyć do wody z lodem, po kilku minutach obrać."
+    },
+    {
+     "tekst": "Marynatę wlać do woreczka strunowego, włożyć jajka, woreczek do pojemnika; marynować 12–24 h, czasem przewracając."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni. Lunchbox tylko z wkładem chłodzącym.",
+   "nasze_zmiany": "Jajka na twardo zamiast na miękko; mirin → ocet ryżowy; 1 jajko na porcję (sól).",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "kinpira-marchew",
+   "nazwa": "Kinpira z marchewki",
+   "zrodlo": "Bareła, Bento #51, s. 266",
+   "porcje_bazowe": 2,
+   "czas_min": 15,
+   "skladniki": [
+    {
+     "nazwa": "marchew duża",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "sezam jasny prażony",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu)",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "cukier",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Marchew pokroić w cienkie słupki (julienne)."
+    },
+    {
+     "tekst": "Smażyć na oleju na średnim ogniu, mieszając.",
+     "min": 3
+    },
+    {
+     "tekst": "Wlać sos i smażyć, aż płyn prawie odparuje – marchew ma zostać jędrna.",
+     "min": 2
+    },
+    {
+     "tekst": "Posypać sezamem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 2 dni. Na zimno lub podgrzana.",
+   "nasze_zmiany": "Mniej cukru, ocet zamiast mirinu.",
+   "znaczniki": [
+    "termos",
+    "lunchbox",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "kinpira-seler",
+   "nazwa": "Kinpira z selera naciowego",
+   "zrodlo": "Bareła, Bento #51, s. 267",
+   "porcje_bazowe": 2,
+   "czas_min": 15,
+   "skladniki": [
+    {
+     "nazwa": "seler naciowy",
+     "ilosc": 5,
+     "jednostka": "łodyg"
+    },
+    {
+     "nazwa": "czarnuszka",
+     "jednostka": "do posypania"
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu)",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "cukier brązowy",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Seler oczyścić z włókien i pokroić w cienkie słupki."
+    },
+    {
+     "tekst": "Smażyć na oleju.",
+     "min": 3
+    },
+    {
+     "tekst": "Wlać sos i smażyć jeszcze ok. 2 min; ostudzić i posypać czarnuszką.",
+     "min": 2
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni.",
+   "nasze_zmiany": "Mniej cukru, ocet zamiast mirinu. U Lidzi obserwować tolerancję.",
+   "znaczniki": [
+    "termos",
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "nikumiso",
+   "nazwa": "Nikumiso",
+   "zrodlo": "Bareła, Bento #57, s. 284",
+   "porcje_bazowe": 2,
+   "czas_min": 15,
+   "skladniki": [
+    {
+     "nazwa": "mielona pierś z indyka lub kurczaka",
+     "ilosc": 300,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "por, biała część",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "szczypior z cebulek",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "pasta miso",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "cukier",
+     "ilosc": 1,
+     "jednostka": "łyżeczka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu)",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "zimna woda",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Por przekroić wzdłuż na 4 i drobno posiekać; smażyć na oleju.",
+     "min": 4
+    },
+    {
+     "tekst": "Dodać mięso i smażyć, mieszając.",
+     "min": 5
+    },
+    {
+     "tekst": "Wlać wymieszany sos i smażyć, aż nadmiar płynu odparuje.",
+     "min": 5
+    },
+    {
+     "tekst": "Szczypior dodać przed podaniem."
+    }
+   ],
+   "przechowywanie": "Lodówka do 2 dni; mrożenie – tak. Szczypior dodawać na bieżąco.",
+   "nasze_zmiany": "Mielona pierś; cukier 1 łyżeczka; miso jest słone – nie dosalać. Podawać z białą kaszą gryczaną lub ryżem.",
+   "temp_kontrola": "Drób: 74°C w środku (termometr z sondą); przy podgrzewaniu też do 74°C.",
+   "znaczniki": [
+    "termos",
+    "mrozenie"
+   ]
+  },
+  {
+   "id": "marchewka-z-jajkiem",
+   "nazwa": "Marchewka z jajkiem (ninjin shirishiri)",
+   "zrodlo": "Bareła, Bento #57, s. 287",
+   "porcje_bazowe": 2,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "marchew duża",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "jajka",
+     "ilosc": 3,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 2.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "olej",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Marchew pokroić w cienkie słupki i smażyć na oleju na średnim ogniu.",
+     "min": 4
+    },
+    {
+     "tekst": "Wbić jajka, dodać sos sojowy i smażyć, mieszając, do całkowitego ścięcia jajek.",
+     "min": 3
+    }
+   ],
+   "przechowywanie": "Pojemnik z uszczelką, lodówka do 2 dni. Na zimno; lunchbox z wkładem chłodzącym.",
+   "znaczniki": [
+    "lunchbox",
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "yakisoba-indyk",
+   "nazwa": "Yakisoba z indykiem i brokułem",
+   "zrodlo": "Bareła, Bento #58, s. 288 (zmienione)",
+   "porcje_bazowe": 2,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "makaron soba lub pełnoziarnisty",
+     "ilosc": 120,
+     "jednostka": "g",
+     "uwagi": "mniej niż w oryginale"
+    },
+    {
+     "nazwa": "mielony indyk (zamiast wieprzowiny)",
+     "ilosc": 150,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "szalotka",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 2,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "pieczarki",
+     "ilosc": 150,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "brokuł (różyczki)",
+     "ilosc": 150,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "kapusta pekińska (zamiast kiełków)",
+     "ilosc": 1,
+     "jednostka": "garść"
+    },
+    {
+     "nazwa": "sos sojowy o obniżonej zawartości soli",
+     "ilosc": 4,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "sos Worcestershire",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "sos ostrygowy",
+     "ilosc": 4,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ketchup",
+     "ilosc": 4,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "cukier",
+     "ilosc": 2,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "ocet ryżowy (zamiast mirinu i sake)",
+     "ilosc": 2,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Posiekać szalotkę i czosnek, marchew w słupki, pieczarki w plasterki, brokuł na małe różyczki; wymieszać sos."
+    },
+    {
+     "tekst": "Makaron ugotować według opakowania."
+    },
+    {
+     "tekst": "W woku smażyć mięso, dodać szalotkę i czosnek.",
+     "min": 4
+    },
+    {
+     "tekst": "Dodać marchew, pieczarki, brokuł i kapustę – warzywa mają zostać chrupiące.",
+     "min": 4
+    },
+    {
+     "tekst": "Dodać makaron, wlać sos, wymieszać i podgrzać.",
+     "min": 2
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni. Najlepsza na ciepło.",
+   "nasze_zmiany": "Indyk zamiast wieprzowiny; bez sake i kiełków mung; mniej cukru i makaronu, więcej warzyw.",
+   "temp_kontrola": "Drób: 74°C w środku (termometr z sondą); przy podgrzewaniu też do 74°C.",
+   "znaczniki": [
+    "termos"
+   ]
+  },
+  {
+   "id": "warzywa-korzeniowe-pieczone",
+   "nazwa": "Pieczone warzywa korzeniowe",
+   "zrodlo": "Bareła, Bento, s. 305",
+   "porcje_bazowe": 2,
+   "czas_min": 45,
+   "skladniki": [
+    {
+     "nazwa": "seler korzeniowy",
+     "ilosc": 0.5,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "pietruszka",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "marchew średnia",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "buraki małe",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "cebula czerwona mała",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "miód",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "rozmaryn suszony",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Warzywa obrać i pokroić w kostkę 1,5–2 cm, cebule w ósemki."
+    },
+    {
+     "tekst": "Ułożyć na blasze, doprawić solą i rozmarynem, polać 1 łyżką oleju, wymieszać."
+    },
+    {
+     "tekst": "Piec w 200°C, co jakiś czas mieszając.",
+     "min": 30
+    },
+    {
+     "tekst": "Polać olejem z miodem, wymieszać i piec do miękkości.",
+     "min": 12
+    }
+   ],
+   "przechowywanie": "Lodówka do 4 dni. Na zimno lub podgrzane.",
+   "nasze_zmiany": "Olej zamiast masła klarowanego, mniej miodu; buraki z tej blachy → pasta buraczana.",
+   "znaczniki": [
+    "termos",
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "kurczak-musztardowy-por",
+   "nazwa": "Kurczak z porem i marchewką w sosie musztardowo-miodowym + pęczak",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 6,
+   "czas_min": 45,
+   "skladniki": [
+    {
+     "nazwa": "filet z piersi kurczaka",
+     "ilosc": 700,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "por (biała i jasnozielona część)",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 400,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 1,
+     "jednostka": "szt.",
+     "uwagi": "ok. 150 g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 2,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 300,
+     "jednostka": "ml"
+    },
+    {
+     "nazwa": "mleko 2%",
+     "ilosc": 200,
+     "jednostka": "ml",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "mąka pszenna",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "musztarda (Dijon lub sarepska)",
+     "ilosc": 3,
+     "jednostka": "łyżki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "miód",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "tymianek suszony",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "kasza jęczmienna pęczak (sucha)",
+     "ilosc": 300,
+     "jednostka": "g",
+     "grupa": "Dodatek",
+     "uwagi": "opak. 400 g lub 4 × 100 g"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Kurczaka pokroić w kostkę 2 cm, por w półplasterki, marchew w plasterki 3 mm, cebulę w kostkę, czosnek posiekać."
+    },
+    {
+     "tekst": "Kurczaka obsmażyć partiami na 1 łyżce oleju, aż się zrumieni; odłożyć.",
+     "min": 5
+    },
+    {
+     "tekst": "Na 1 łyżce oleju zeszklić cebulę, por i marchew; dodać czosnek na 1 min.",
+     "min": 7
+    },
+    {
+     "tekst": "Wlać wodę, dusić pod przykryciem, aż marchew będzie prawie miękka.",
+     "min": 10
+    },
+    {
+     "tekst": "Dodać kurczaka; mleko rozmieszać z mąką, wlać z musztardą, miodem i tymiankiem; zagotować i gotować do zgęstnienia. Kurczak ≥74°C w środku.",
+     "min": 5
+    },
+    {
+     "tekst": "Pęczak przepłukać, zalać 900 ml osolonej wody, gotować pod przykryciem na małym ogniu, potem odstawić na 10 min.",
+     "min": 30
+    },
+    {
+     "tekst": "Ostudzić, podzielić na 6 pojemników (sos + pęczak): 2 do lodówki (środa), 4 od razu do zamrażarki (czwartek–piątek); najpóźniej 2 h od ugotowania."
+    }
+   ],
+   "przechowywanie": "Porcje na 3. dzień (środa) – lodówka; czw–pt – zamrażarka, w środę rano przełożyć do lodówki. Rano zagotować z 1–2 łyżkami wody (sos po rozmrożeniu zamieszać) i przełożyć do nagrzanego termosu.",
+   "nasze_zmiany": "Sos zagęszczony mlekiem z mąką zamiast śmietany. Musztardy wyraźnie więcej niż w sosach śmietanowych – ma dominować.",
+   "temp_kontrola": "Kurczak 74°C; podgrzewanie do 74°C (parowanie); termos ≥60°C o 12:30.",
+   "znaczniki": [
+    "termos"
+   ]
+  },
+  {
+   "id": "bolognese-warzywa",
+   "nazwa": "Spaghetti bolognese z warzywami",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 9,
+   "czas_min": 55,
+   "skladniki": [
+    {
+     "nazwa": "mięso mielone chude (z szynki wieprzowej lub pierś indyka)",
+     "ilosc": 1000,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 2,
+     "jednostka": "szt.",
+     "uwagi": "ok. 300 g"
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 400,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 4,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "koncentrat pomidorowy",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "passata pomidorowa",
+     "ilosc": 1200,
+     "jednostka": "g",
+     "uwagi": "resztę z 2. butelki (ok. 150–200 g) zamrozić na dip"
+    },
+    {
+     "nazwa": "oregano suszone",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "bazylia suszona",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "liść laurowy",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    },
+    {
+     "nazwa": "spaghetti pełnoziarniste (suche)",
+     "ilosc": 500,
+     "jednostka": "g",
+     "uwagi": "gotować porcję dzienną na bieżąco, ok. 155 g",
+     "grupa": "Dodatek"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Cebulę posiekać, marchew zetrzeć na drobnych oczkach, czosnek przecisnąć."
+    },
+    {
+     "tekst": "Mięso smażyć na oleju w dużym garnku, rozbijając grudki, aż straci surowy kolor.",
+     "min": 10
+    },
+    {
+     "tekst": "Dodać cebulę i marchew, smażyć.",
+     "min": 8
+    },
+    {
+     "tekst": "Dodać czosnek i koncentrat, smażyć 1 min; wlać passatę, dodać przyprawy.",
+     "min": 1
+    },
+    {
+     "tekst": "Dusić pod uchyloną pokrywką, mieszając co kilka minut. Mięso ≥71°C (drób 74°C).",
+     "min": 35
+    },
+    {
+     "tekst": "Usunąć liście laurowe, ostudzić, podzielić na 3 pojemniki (po 1 na dzień), lodówka."
+    },
+    {
+     "tekst": "Wieczorem: makaron ugotować al dente w osolonej wodzie, sos podgrzać do parowania.",
+     "min": 11
+    }
+   ],
+   "przechowywanie": "Sos: lodówka do 3 dni (pn–śr). Makaron gotowany na bieżąco.",
+   "nasze_zmiany": "Dużo warzyw w sosie, mniejsza porcja makaronu pełnoziarnistego, bez sera na wierzchu (opcjonalnie łyżeczka parmezanu dla L).",
+   "temp_kontrola": "Mielona wieprzowina 71°C, mielony drób 74°C; podgrzewanie do 74°C.",
+   "znaczniki": [
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "gulasz-indyk-dynia",
+   "nazwa": "Gulasz z indyka z dynią i marchewką + bulgur",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 4,
+   "czas_min": 50,
+   "skladniki": [
+    {
+     "nazwa": "filet z piersi indyka",
+     "ilosc": 500,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "dynia hokkaido (ze skórką)",
+     "ilosc": 500,
+     "jednostka": "g",
+     "uwagi": "1 mała dynia"
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 200,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 1,
+     "jednostka": "szt.",
+     "uwagi": "ok. 150 g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 2,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 1.5,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "koncentrat pomidorowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "papryka słodka",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "papryka wędzona",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "majeranek",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "kminek mielony",
+     "ilosc": 0.25,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 300,
+     "jednostka": "ml"
+    },
+    {
+     "nazwa": "natka pietruszki",
+     "ilosc": 0.5,
+     "jednostka": "pęczka"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    },
+    {
+     "nazwa": "bulgur (suchy)",
+     "ilosc": 200,
+     "jednostka": "g",
+     "grupa": "Dodatek"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Indyka pokroić w kostkę 2 cm, dynię (ze skórką, bez pestek) w kostkę 2 cm, marchew w plasterki, cebulę w kostkę."
+    },
+    {
+     "tekst": "Indyka obsmażyć na oleju.",
+     "min": 5
+    },
+    {
+     "tekst": "Dodać cebulę i marchew, smażyć; potem czosnek, papryki i koncentrat na 1 min.",
+     "min": 5
+    },
+    {
+     "tekst": "Wlać wodę, dusić pod przykryciem.",
+     "min": 15
+    },
+    {
+     "tekst": "Dodać dynię, dusić do miękkości (część się rozpadnie i zagęści sos). Doprawić majerankiem i kminkiem, posypać natką. Indyk ≥74°C.",
+     "min": 15
+    },
+    {
+     "tekst": "Bulgur: 1 część na 2 części osolonej wody, gotować pod przykryciem, odstawić na 5 min.",
+     "min": 12
+    },
+    {
+     "tekst": "Ostudzić, 4 pojemniki (gulasz + bulgur), lodówka."
+    }
+   ],
+   "przechowywanie": "Lodówka do 2 dni (czw–pt). Rano zagotować i przełożyć do nagrzanego termosu.",
+   "nasze_zmiany": "Dynia hokkaido zamiast ziemniaków – zagęszcza sos; bulgur zamiast kaszy gryczanej.",
+   "temp_kontrola": "Indyk 74°C; podgrzewanie do 74°C; termos ≥60°C.",
+   "znaczniki": [
+    "termos",
+    "mrozenie"
+   ]
+  },
+  {
+   "id": "paluszki-dorsz",
+   "nazwa": "Domowe paluszki z dorsza z air fryera",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 6,
+   "czas_min": 30,
+   "skladniki": [
+    {
+     "nazwa": "filet z dorsza bez skóry (rozmrożony)",
+     "ilosc": 750,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "jajka",
+     "ilosc": 2,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "mąka pszenna",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "płatki owsiane błyskawiczne",
+     "ilosc": 60,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "bułka tarta",
+     "ilosc": 40,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "papryka słodka",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "czosnek granulowany",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "zioła suszone (oregano lub tymianek)",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "sól",
+     "jednostka": "szczypta"
+    },
+    {
+     "nazwa": "olej rzepakowy w sprayu lub pędzelkiem",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Dorsza osuszyć ręcznikiem, pokroić w paski ok. 2 × 2 × 8 cm, lekko posolić."
+    },
+    {
+     "tekst": "Płatki zmielić z bułką tartą i przyprawami. Paski obtoczyć w mące, roztrzepanym jajku i panierce."
+    },
+    {
+     "tekst": "Air fryer 200°C, jedna warstwa, spryskać olejem; w połowie obrócić. Ryba ≥63°C w środku.",
+     "min": 11
+    },
+    {
+     "tekst": "Połowę (na piątek) ostudzić i schować do lodówki."
+    }
+   ],
+   "przechowywanie": "Lodówka 1 dzień (na piątek). Odświeżyć w air fryerze 180°C ok. 6 min.",
+   "nasze_zmiany": "Panierka owsiana zamiast smażenia na głębokim tłuszczu.",
+   "temp_kontrola": "Ryba 63°C; odgrzewanie do parowania (74°C).",
+   "znaczniki": [
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "lodeczki-ziemniaczane",
+   "nazwa": "Pieczone łódeczki ziemniaczane (air fryer)",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 6,
+   "czas_min": 30,
+   "skladniki": [
+    {
+     "nazwa": "ziemniaki",
+     "ilosc": 1000,
+     "jednostka": "g",
+     "uwagi": "ze skórką, dobrze umyte"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 1.5,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "papryka słodka",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "tymianek lub rozmaryn suszony",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "sól",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Ziemniaki pokroić w łódeczki, osuszyć, wymieszać z olejem i przyprawami."
+    },
+    {
+     "tekst": "Druga komora air fryera 200°C, 2× potrząsnąć. Ustawić synchronizację zakończenia z dorszem.",
+     "min": 22
+    },
+    {
+     "tekst": "Połowę ostudzić na piątek."
+    }
+   ],
+   "przechowywanie": "Lodówka 1 dzień. Odświeżyć w air fryerze 200°C ok. 6 min.",
+   "znaczniki": [
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "dip-pomidorowy",
+   "nazwa": "Dip pomidorowy z passaty",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 6,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "passata (zamrożona reszta z bolognese)",
+     "ilosc": 200,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "oliwa lub olej rzepakowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "oregano suszone",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "bazylia suszona",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "sól, szczypta cukru",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Czosnek podsmażyć chwilę na oleju, dodać passatę i zioła, zagotować i gotować do lekkiego zgęstnienia.",
+     "min": 6
+    },
+    {
+     "tekst": "Ostudzić; podawać do paluszków (ok. 2 łyżki na osobę)."
+    }
+   ],
+   "przechowywanie": "Lodówka do 4 dni.",
+   "znaczniki": [
+    "dla_lidzi"
+   ]
+  },
+  {
+   "id": "pasta-jajeczna",
+   "nazwa": "Pasta jajeczna ze szczypiorkiem",
+   "zrodlo": "Własny (plan 7–11.12.2026)",
+   "porcje_bazowe": 4,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "jajka ugotowane na twardo",
+     "ilosc": 10,
+     "jednostka": "szt.",
+     "uwagi": "na S i P na 2 dni; dla L osobno 4 jajka w plasterkach"
+    },
+    {
+     "nazwa": "serek homogenizowany naturalny",
+     "ilosc": 3,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "musztarda",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "szczypiorek",
+     "ilosc": 0.5,
+     "jednostka": "pęczka"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Jajka (14 szt. razem z jajkami dla L) włożyć do zimnej wody, od zagotowania gotować, zahartować zimną wodą.",
+     "min": 10
+    },
+    {
+     "tekst": "10 jajek posiekać lub rozgnieść widelcem, wymieszać z serkiem, musztardą i szczypiorkiem, doprawić."
+    },
+    {
+     "tekst": "4 jajka dla L zostawić w skorupkach w lodówce."
+    }
+   ],
+   "przechowywanie": "Pasta: lodówka do 3 dni. Jajka w skorupkach: do 7 dni.",
+   "nasze_zmiany": "Bez majonezu (L nie lubi; mniej tłuszczu). L dostaje jajko w plasterkach na kanapce.",
+   "temp_kontrola": "Jajka całkowicie ścięte (min. 10 min od wrzenia).",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "klopsiki-drobiowe-pomidor",
+   "nazwa": "Klopsiki drobiowe w sosie pomidorowym",
+   "zrodlo": "Własny (plan 30.11 i 14–18.12.2026)",
+   "porcje_bazowe": 8,
+   "czas_min": 45,
+   "skladniki": [
+    {
+     "nazwa": "mięso mielone z kurczaka (lub indyka)",
+     "ilosc": 1200,
+     "jednostka": "g",
+     "uwagi": "Lidl 3 × 400 g"
+    },
+    {
+     "nazwa": "jajko",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "płatki owsiane błyskawiczne",
+     "ilosc": 50,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 0.5,
+     "jednostka": "szt.",
+     "uwagi": "drobno posiekana"
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 1,
+     "jednostka": "ząbek"
+    },
+    {
+     "nazwa": "majeranek",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 0.5,
+     "jednostka": "szt.",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 10,
+     "jednostka": "g",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "passata pomidorowa",
+     "ilosc": 700,
+     "jednostka": "g",
+     "uwagi": "1 butelka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "koncentrat pomidorowy",
+     "ilosc": 1,
+     "jednostka": "łyżka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "oregano / bazylia suszona",
+     "ilosc": 1,
+     "jednostka": "łyżeczka",
+     "grupa": "Sos"
+    },
+    {
+     "nazwa": "sól, szczypta cukru",
+     "jednostka": "do smaku",
+     "grupa": "Sos"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Mięso wymieszać z jajkiem, płatkami, cebulą, czosnkiem i przyprawami; uformować ok. 36 kulek (~35 g)."
+    },
+    {
+     "tekst": "Air fryer 180°C, 2 tury (obie komory); środek ≥74°C.",
+     "min": 12
+    },
+    {
+     "tekst": "Sos: zeszklić cebulę na oleju, dodać koncentrat, passatę i zioła; gotować.",
+     "min": 10
+    },
+    {
+     "tekst": "Włożyć klopsiki do sosu i dusić.",
+     "min": 5
+    },
+    {
+     "tekst": "Ostudzić: porcja na poniedziałek (S, P, 2 goście) do lodówki; 4 pojemniki (S i P, czw–pt) od razu do zamrażarki – najpóźniej 2 h od ugotowania."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni; zamrażarka do 3 mies. Rozmrażać w lodówce; podgrzewać w garnku do ≥74°C.",
+   "temp_kontrola": "Drób 74°C; podgrzewanie do 74°C; termos ≥60°C o 12:30.",
+   "nasze_zmiany": "Smakowało rodzinie (30.11–2.12.2026). Mięso drobiowe z promocji zamiast indyka.",
+   "znaczniki": [
+    "termos"
+   ]
+  },
+  {
+   "id": "warzywa-korzeniowe-miod",
+   "nazwa": "Pieczone warzywa korzeniowe z miodem i rozmarynem",
+   "zrodlo": "Bareła, Bento s. 305 – nasza wersja (30.11.2026)",
+   "porcje_bazowe": 8,
+   "czas_min": 50,
+   "skladniki": [
+    {
+     "nazwa": "seler korzeniowy",
+     "ilosc": 500,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "pietruszka (korzeń)",
+     "ilosc": 400,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 500,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "buraki",
+     "ilosc": 400,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula czerwona",
+     "ilosc": 2,
+     "jednostka": "szt.",
+     "uwagi": "w ósemki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 30,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "miód",
+     "ilosc": 1.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "rozmaryn suszony, sól",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Warzywa obrać, pokroić w kostkę 1,5–2 cm, cebulę w ósemki; wymieszać z olejem, solą i rozmarynem; 2 blachy, jedna warstwa."
+    },
+    {
+     "tekst": "Piekarnik 200°C, w połowie przemieszać.",
+     "min": 30
+    },
+    {
+     "tekst": "Polać miodem, piec do miękkości i lekkiego przypieczenia.",
+     "min": 12
+    },
+    {
+     "tekst": "Ostudzić; porcja na poniedziałek do lodówki, porcje czw–pt do zamrażarki razem z klopsikami."
+    }
+   ],
+   "przechowywanie": "Lodówka do 4 dni; po zamrożeniu bardziej miękkie. Odgrzewać w air fryerze 180°C 5–6 min lub w garnku z sosem.",
+   "nasze_zmiany": "Szczególnie smakowały (30.11.2026) – dodawać do innych dań.",
+   "znaczniki": [
+    "termos"
+   ]
+  },
+  {
+   "id": "krem-dynia-marchew",
+   "nazwa": "Krem z dyni hokkaido i marchewki",
+   "zrodlo": "Własny (plan 14–18.12.2026)",
+   "porcje_bazowe": 10,
+   "czas_min": 40,
+   "skladniki": [
+    {
+     "nazwa": "dynia hokkaido (ze skórką)",
+     "ilosc": 1800,
+     "jednostka": "g",
+     "uwagi": "2 średnie"
+    },
+    {
+     "nazwa": "marchew",
+     "ilosc": 400,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "cebula",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "czosnek",
+     "ilosc": 2,
+     "jednostka": "ząbki"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 2,
+     "jednostka": "łyżki"
+    },
+    {
+     "nazwa": "woda",
+     "ilosc": 1500,
+     "jednostka": "ml"
+    },
+    {
+     "nazwa": "majeranek",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "gałka muszkatołowa",
+     "jednostka": "szczypta"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    },
+    {
+     "nazwa": "pestki dyni",
+     "ilosc": 30,
+     "jednostka": "g",
+     "uwagi": "dla S i P",
+     "grupa": "Do podania"
+    },
+    {
+     "nazwa": "pieczywo na grzanki",
+     "ilosc": 6,
+     "jednostka": "kromek",
+     "uwagi": "air fryer 180°C 4–5 min",
+     "grupa": "Do podania"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Dynię umyć, przekroić, usunąć pestki, pokroić ze skórką w kostkę; marchew w plasterki, cebulę w kostkę."
+    },
+    {
+     "tekst": "Cebulę zeszklić na oleju, dodać czosnek, dynię i marchew; chwilę podsmażyć.",
+     "min": 5
+    },
+    {
+     "tekst": "Zalać wodą, gotować pod przykryciem do miękkości.",
+     "min": 25
+    },
+    {
+     "tekst": "Zmiksować na gładko, doprawić majerankiem, gałką, solą i pieprzem."
+    },
+    {
+     "tekst": "Ostudzić, 3 pojemniki (pn, wt, śr) do lodówki w ciągu 2 h."
+    }
+   ],
+   "przechowywanie": "Lodówka do 3 dni (pn–śr). Podgrzewać do wrzenia.",
+   "temp_kontrola": "Podgrzewanie do wrzenia.",
+   "nasze_zmiany": "Bez śmietany; łagodny, niekwaśny – na kolację także dla L (mała porcja).",
+   "znaczniki": []
+  },
+  {
+   "id": "piers-pieczona-kanapki",
+   "nazwa": "Pieczona pierś z kurczaka do kanapek",
+   "zrodlo": "Własny",
+   "porcje_bazowe": 10,
+   "czas_min": 35,
+   "skladniki": [
+    {
+     "nazwa": "filet z piersi kurczaka",
+     "ilosc": 2,
+     "jednostka": "szt.",
+     "uwagi": "z zamrażarki, ok. 500–600 g; rozmrażać w lodówce od soboty"
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "papryka słodka",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "czosnek granulowany",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "majeranek",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "sól",
+     "jednostka": "do smaku"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Piersi osuszyć, natrzeć olejem i przyprawami."
+    },
+    {
+     "tekst": "Air fryer 180°C, w połowie obrócić; środek ≥74°C (termometr z sondą).",
+     "min": 20
+    },
+    {
+     "tekst": "Odpocząć 10 min, ostudzić, pokroić w cienkie plastry, pojemnik do lodówki.",
+     "min": 10
+    }
+   ],
+   "przechowywanie": "Lodówka do 3–4 dni (do śr 16.12).",
+   "temp_kontrola": "Drób 74°C w najgrubszym miejscu.",
+   "nasze_zmiany": "Zamiast szynki ze sklepu – mięso po obróbce cieplnej (ciąża: bez zimnych wędlin).",
+   "znaczniki": [
+    "lunchbox"
+   ]
+  },
+  {
+   "id": "dorsz-ziola-airfryer",
+   "nazwa": "Dorsz z ziołami z air fryera",
+   "zrodlo": "Własny",
+   "porcje_bazowe": 3,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "filet z dorsza bez skóry (rozmrożony)",
+     "ilosc": 475,
+     "jednostka": "g",
+     "uwagi": "1 opak. mrożony"
+    },
+    {
+     "nazwa": "oliwa lub olej rzepakowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "koperek lub natka / zioła suszone",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "papryka słodka",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    },
+    {
+     "nazwa": "cytryna",
+     "ilosc": 0.5,
+     "jednostka": "szt.",
+     "uwagi": "sok i plasterki – nie dla L"
+    },
+    {
+     "nazwa": "sól, pieprz",
+     "jednostka": "do smaku"
+    },
+    {
+     "nazwa": "ziemniaki",
+     "ilosc": 400,
+     "jednostka": "g",
+     "grupa": "Dodatek"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Ziemniaki ugotować w osolonej wodzie.",
+     "min": 20
+    },
+    {
+     "tekst": "Dorsza osuszyć, pokroić na porcje, posmarować olejem, posypać ziołami i papryką, posolić."
+    },
+    {
+     "tekst": "Air fryer 200°C; środek ≥63°C. Porcję L bez cytryny.",
+     "min": 11
+    },
+    {
+     "tekst": "S i P skropić cytryną przy podaniu."
+    }
+   ],
+   "przechowywanie": "Na bieżąco.",
+   "temp_kontrola": "Ryba 63°C.",
+   "nasze_zmiany": "Dla L mała porcja bez cytryny (refluks).",
+   "znaczniki": []
+  },
+  {
+   "id": "surowka-marchew-jablko",
+   "nazwa": "Surówka z marchewki i jabłka",
+   "zrodlo": "Klasyczna",
+   "porcje_bazowe": 3,
+   "czas_min": 10,
+   "skladniki": [
+    {
+     "nazwa": "marchew",
+     "ilosc": 300,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "jabłko",
+     "ilosc": 1,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "olej rzepakowy",
+     "ilosc": 1,
+     "jednostka": "łyżka"
+    },
+    {
+     "nazwa": "sok z cytryny",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Marchew i jabłko zetrzeć na tarce o grubych oczkach, wymieszać z olejem i sokiem z cytryny."
+    }
+   ],
+   "przechowywanie": "Na bieżąco (ciemnieje).",
+   "znaczniki": []
+  },
+  {
+   "id": "jablka-pieczone-cynamon",
+   "nazwa": "Pieczone jabłka z cynamonem i orzechami",
+   "zrodlo": "Własny",
+   "porcje_bazowe": 3,
+   "czas_min": 20,
+   "skladniki": [
+    {
+     "nazwa": "jabłka",
+     "ilosc": 3,
+     "jednostka": "szt."
+    },
+    {
+     "nazwa": "orzechy włoskie",
+     "ilosc": 30,
+     "jednostka": "g"
+    },
+    {
+     "nazwa": "miód",
+     "ilosc": 1,
+     "jednostka": "łyżeczka"
+    },
+    {
+     "nazwa": "cynamon",
+     "ilosc": 0.5,
+     "jednostka": "łyżeczki"
+    }
+   ],
+   "kroki": [
+    {
+     "tekst": "Jabłka umyć, wydrążyć gniazda, nadziać posiekanymi orzechami z miodem i cynamonem."
+    },
+    {
+     "tekst": "Air fryer 180°C do miękkości.",
+     "min": 16
+    }
+   ],
+   "przechowywanie": "Na bieżąco.",
+   "znaczniki": []
+  }
+ ],
+ "zaktualizowano": "2026-12-11T19:30:00+01:00"
+}

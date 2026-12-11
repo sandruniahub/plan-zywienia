@@ -7,6 +7,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import pl.rodzina.planzywienia.ui.AplikacjaPlan
 import pl.rodzina.planzywienia.ui.PlanTheme
 
@@ -22,7 +24,8 @@ class MainActivity : ComponentActivity() {
             prosbaPowiadomienia.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
         setContent {
-            PlanTheme {
+            val stan by vm.stan.collectAsStateWithLifecycle()
+            PlanTheme(motyw = stan.motyw) {
                 AplikacjaPlan(vm)
             }
         }

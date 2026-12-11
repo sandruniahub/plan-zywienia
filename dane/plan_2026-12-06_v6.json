@@ -1,0 +1,882 @@
+{
+ "schemat": 1,
+ "wersja": 6,
+ "zaktualizowano": "2026-12-04T21:25:00+01:00",
+ "tydzien": {
+  "od": "2026-12-06",
+  "do": "2026-12-11",
+  "tytul": "7–11.12.2026"
+ },
+ "osoby": [
+  {
+   "id": "S",
+   "imie": "Sandra"
+  },
+  {
+   "id": "P",
+   "imie": "Patryk"
+  },
+  {
+   "id": "L",
+   "imie": "Lidzia"
+  }
+ ],
+ "sesje": [
+  {
+   "data": "2026-12-06",
+   "tytul": "Niedzielne gotowanie",
+   "czas_min": 110,
+   "partie": [
+    {
+     "partia_id": "nd-A",
+     "przepis_id": "kurczak-musztardowy-por",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "przechowywanie": "lodówka (śr) + zamrażarka (czw–pt)"
+    },
+    {
+     "partia_id": "nd-B",
+     "przepis_id": "bolognese-warzywa",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+     ],
+     "przechowywanie": "lodówka"
+    },
+    {
+     "partia_id": "nd-C",
+     "przepis_id": "pasta-jajeczna",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-07",
+      "2026-12-08"
+     ],
+     "przechowywanie": "lodówka"
+    }
+   ],
+   "kroki": [
+    {
+     "nr": 1,
+     "tekst": "14 jajek do zimnej wody – od wrzenia 10 min, zahartować",
+     "min": 10,
+     "przepis_id": "pasta-jajeczna"
+    },
+    {
+     "nr": 2,
+     "tekst": "Bolognese: posiekać cebulę, zetrzeć marchew; mięso smażyć w dużym garnku",
+     "min": 10,
+     "przepis_id": "bolognese-warzywa"
+    },
+    {
+     "nr": 3,
+     "tekst": "Bolognese: warzywa 8 min, czosnek + koncentrat, passata (resztę ~150–200 g zamrozić), przyprawy; dusić",
+     "min": 35,
+     "przepis_id": "bolognese-warzywa"
+    },
+    {
+     "nr": 4,
+     "tekst": "Pęczak 300 g: przepłukać, 900 ml osolonej wody, pod przykryciem",
+     "min": 30,
+     "przepis_id": "kurczak-musztardowy-por"
+    },
+    {
+     "nr": 5,
+     "tekst": "W tym czasie kurczak: pokroić, obsmażyć, warzywa, dusić, sos musztardowy",
+     "min": 30,
+     "przepis_id": "kurczak-musztardowy-por"
+    },
+    {
+     "nr": 6,
+     "tekst": "Ryż basmati 200 g (1 : 2 wody) – do nikumiso na pn–wt",
+     "min": 12
+    },
+    {
+     "nr": 7,
+     "tekst": "Pasta jajeczna z 10 jajek; 4 jajka dla L w skorupkach",
+     "przepis_id": "pasta-jajeczna"
+    },
+    {
+     "nr": 8,
+     "tekst": "Ostudzić, porcjować: kurczak + pęczak 6 pojemników (2 lodówka, 4 zamrażarka), bolognese 3, ryż 4 porcje; w ciągu 2 h"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "tytul": "Czwartek – paluszki",
+   "czas_min": 40,
+   "partie": [
+    {
+     "partia_id": "cz-A",
+     "przepis_id": "paluszki-dorsz",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "przechowywanie": "lodówka"
+    },
+    {
+     "partia_id": "cz-B",
+     "przepis_id": "lodeczki-ziemniaczane",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "przechowywanie": "lodówka"
+    },
+    {
+     "partia_id": "cz-C",
+     "przepis_id": "surowka-kiszona-kapusta",
+     "mnoznik": 2,
+     "jemy": [
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "przechowywanie": "lodówka"
+    },
+    {
+     "partia_id": "cz-D",
+     "przepis_id": "dip-pomidorowy",
+     "mnoznik": 1,
+     "jemy": [
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "przechowywanie": "lodówka"
+    }
+   ],
+   "kroki": [
+    {
+     "nr": 1,
+     "tekst": "Ziemniaki w łódeczki, z olejem i przyprawami do komory 2 (200°C)",
+     "min": 22,
+     "przepis_id": "lodeczki-ziemniaczane"
+    },
+    {
+     "nr": 2,
+     "tekst": "Dorsz w paski, panierka owsiana; komora 1, 200°C, synchronizacja zakończenia",
+     "min": 11,
+     "przepis_id": "paluszki-dorsz"
+    },
+    {
+     "nr": 3,
+     "tekst": "W tym czasie surówka z kiszonej kapusty (500 g) i dip pomidorowy",
+     "min": 8
+    },
+    {
+     "nr": 4,
+     "tekst": "Połowę paluszków i łódeczek ostudzić na piątek"
+    }
+   ]
+  }
+ ],
+ "dni": [
+  {
+   "data": "2026-12-06",
+   "notatka": "Niedziela handlowa: zakupy i gotowanie.",
+   "posilki": [],
+   "czynnosci": [
+    {
+     "rodzaj": "zakupy",
+     "tekst": "Zakupy na tydzień (Patryk)",
+     "osoby": [
+      "P"
+     ],
+     "godz": "9:00",
+     "opis": "Lista w Keep „Lista zakupów” (promocje Biedronka i Lidl ważne do dziś)."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Nikumiso z zamrażarki do lodówki (Patryk)",
+     "osoby": [
+      "P"
+     ],
+     "godz": "15:00",
+     "opis": "4 porcje na obiady pn–wt. W pn rano jeśli środek jeszcze lekko zmrożony – podgrzewać dłużej pod przykryciem, do parowania."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Niedzielne gotowanie (ok. 1 h 50 min) (Patryk)",
+     "osoby": [
+      "P"
+     ],
+     "godz": "17:00",
+     "opis": "Bolognese, kurczak musztardowy + pęczak, ryż basmati 200 g na pn–wt, jajka i pasta jajeczna. Kurczak: 2 pojemniki do lodówki (śr), 4 do zamrażarki (czw–pt); resztę passaty zamrozić."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-07",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Kanapki z pastą jajeczną ze szczypiorkiem",
+     "porcje": {
+      "S": "pasta z 2 jajek + 2 kromki",
+      "P": "pasta z 3 jajek + 3 kromki",
+      "L": "2 kromki z masłem i jajkiem w plasterkach + szczypiorek"
+     },
+     "przepis_id": "pasta-jajeczna",
+     "partia_id": "nd-C"
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z szynką + ogórek kiszony + mandarynka",
+     "porcje": {
+      "S": "2 kromki, szynka ok. 30 g, 1 ogórek, 1 mandarynka",
+      "L": "1–2 kromki, szynka ok. 25 g, ogórek, mandarynka"
+     },
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi. Szynka: 1. opakowanie pn–wt, 2. od środy."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem, trzyma w lodówce/na zimno."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Nikumiso z indyka z warzywami (z zamrażarki) + ryż basmati",
+     "porcje": {
+      "S": "1 porcja nikumiso + ok. 120 g ugotowanego ryżu",
+      "P": "1 porcja nikumiso + ok. 175 g ryżu",
+      "L": "obiad w szkole"
+     },
+     "uwagi": "Nikumiso rozmrożone w lodówce (z zamrażarki w sobotę wieczorem). Rano zagotować i przełożyć z ryżem do nagrzanego termosu."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Jabłko w plasterkach + masło orzechowe do maczania",
+     "porcje": {
+      "S": "1 jabłko + 1 łyżka masła orz.",
+      "P": "1 jabłko + 1 łyżka",
+      "L": "1 jabłko + 1 łyżeczka"
+     }
+    },
+    {
+     "typ": "kolacja",
+     "godz": "19:15",
+     "miejsce": "dom",
+     "nazwa": "Spaghetti bolognese z warzywami",
+     "porcje": {
+      "S": "sos ok. 240 g + 50 g suchego makaronu",
+      "P": "sos ok. 290 g + 60 g makaronu",
+      "L": "sos ok. 200 g + 45 g makaronu"
+     },
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B",
+     "uwagi": "Makaron ugotować na bieżąco (ok. 155 g suchego na 3 osoby)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Nikumiso zagotować, przełożyć z ryżem do termosu nagrzanego wrzątkiem 5–10 min."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Ugotować makaron do bolognese",
+     "osoby": [],
+     "godz": "18:45",
+     "opis": "Ok. 155 g suchego, 10–12 min; sos podgrzać do parowania.",
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B"
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00",
+     "opis": "Jogurt 100 g + mleko 120 ml + owoce ok. 100 g; do lodówki."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Kanapki z pastą jajeczną ze szczypiorkiem",
+     "porcje": {
+      "S": "pasta z 2 jajek + 2 kromki",
+      "P": "pasta z 3 jajek + 3 kromki",
+      "L": "2 kromki z masłem i jajkiem w plasterkach + szczypiorek"
+     },
+     "przepis_id": "pasta-jajeczna",
+     "partia_id": "nd-C"
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z szynką + ogórek kiszony + mandarynka",
+     "porcje": {
+      "S": "2 kromki, szynka ok. 30 g, 1 ogórek, 1 mandarynka",
+      "L": "1–2 kromki, szynka ok. 25 g, ogórek, mandarynka"
+     },
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi. Szynka: 1. opakowanie pn–wt, 2. od środy."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem, trzyma w lodówce/na zimno."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Nikumiso z indyka z warzywami (z zamrażarki) + ryż basmati",
+     "porcje": {
+      "S": "1 porcja nikumiso + ok. 120 g ugotowanego ryżu",
+      "P": "1 porcja nikumiso + ok. 175 g ryżu",
+      "L": "obiad w szkole"
+     },
+     "uwagi": "Nikumiso rozmrożone w lodówce (z zamrażarki w sobotę wieczorem). Rano zagotować i przełożyć z ryżem do nagrzanego termosu."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Jabłko w plasterkach + masło orzechowe do maczania",
+     "porcje": {
+      "S": "1 jabłko + 1 łyżka masła orz.",
+      "P": "1 jabłko + 1 łyżka",
+      "L": "1 jabłko + 1 łyżeczka"
+     }
+    },
+    {
+     "typ": "kolacja",
+     "godz": "19:15",
+     "miejsce": "dom",
+     "nazwa": "Spaghetti bolognese z warzywami",
+     "porcje": {
+      "S": "sos ok. 240 g + 50 g suchego makaronu",
+      "P": "sos ok. 290 g + 60 g makaronu",
+      "L": "sos ok. 200 g + 45 g makaronu"
+     },
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B",
+     "uwagi": "Makaron ugotować na bieżąco (ok. 155 g suchego na 3 osoby)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Nikumiso zagotować, przełożyć z ryżem do termosu nagrzanego wrzątkiem 5–10 min."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Ugotować makaron do bolognese",
+     "osoby": [],
+     "godz": "18:45",
+     "opis": "Ok. 155 g suchego, 10–12 min; sos podgrzać do parowania.",
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B"
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00",
+     "opis": "Jogurt 100 g + mleko 120 ml + owoce ok. 100 g; do lodówki."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Serek wiejski z rzodkiewką i ogórkiem kiszonym + pieczywo (L: kanapki z serem + kakao)",
+     "porcje": {
+      "S": "serek 150 g + 2 kromki",
+      "P": "serek 200 g + 3 kromki",
+      "L": "2 kromki z serem (2 plastry) + kakao 200 ml"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z szynką + ogórek kiszony + mandarynka",
+     "porcje": {
+      "S": "2 kromki, szynka ok. 30 g, 1 ogórek, 1 mandarynka",
+      "L": "1–2 kromki, szynka ok. 25 g, ogórek, mandarynka"
+     },
+     "uwagi": "Torba termiczna z 2 wkładami chłodzącymi. Szynka: 1. opakowanie pn–wt, 2. od środy."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem, trzyma w lodówce/na zimno."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Kurczak z porem i marchewką w sosie musztardowo-miodowym + pęczak",
+     "porcje": {
+      "S": "ok. 240 g dania + 120 g pęczaku",
+      "P": "ok. 245 g dania + 175 g pęczaku",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "kurczak-musztardowy-por",
+     "partia_id": "nd-A"
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "16:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Mandarynki + orzechy włoskie",
+     "porcje": {
+      "S": "2 mandarynki + 15 g orzechów",
+      "P": "2 mandarynki + 20 g",
+      "L": "2 mandarynki + 15 g"
+     }
+    },
+    {
+     "typ": "kolacja",
+     "godz": "20:15",
+     "miejsce": "dom",
+     "nazwa": "Spaghetti bolognese z warzywami",
+     "porcje": {
+      "S": "sos ok. 240 g + 50 g suchego makaronu",
+      "P": "sos ok. 290 g + 60 g makaronu",
+      "L": "sos ok. 200 g + 45 g makaronu"
+     },
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B",
+     "uwagi": "Makaron ugotować na bieżąco (ok. 155 g suchego na 3 osoby)."
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Kurczak z pęczakiem: zagotować z 1–2 łyżkami wody, zamieszać sos, przełożyć do termosu nagrzanego wrzątkiem 5–10 min."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Kurczak (czw–pt) i dorsz z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "6:30",
+     "opis": "4 pojemniki kurczaka z pęczakiem (S i P, czw–pt) i dorsz na paluszki w czwartek."
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Otworzyć drugie opakowanie szynki",
+     "osoby": [],
+     "godz": "6:35",
+     "opis": "Pierwsze zużyć lub wyrzucić."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Ugotować makaron do bolognese",
+     "osoby": [],
+     "godz": "19:45",
+     "opis": "Ok. 155 g suchego, 10–12 min; sos podgrzać do parowania.",
+     "przepis_id": "bolognese-warzywa",
+     "partia_id": "nd-B"
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00",
+     "opis": "Jogurt 100 g + mleko 120 ml + owoce ok. 100 g; do lodówki."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Serek wiejski z rzodkiewką i ogórkiem kiszonym + pieczywo (L: kanapki z serem + kakao)",
+     "porcje": {
+      "S": "serek 150 g + 2 kromki",
+      "P": "serek 200 g + 3 kromki",
+      "L": "2 kromki z serem (2 plastry) + kakao 200 ml"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z serem żółtym light + jabłko",
+     "porcje": {
+      "S": "2 kromki, 2 plastry sera, 1 jabłko",
+      "L": "1–2 kromki, 2 plastry sera, jabłko"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + kaki)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + kaki ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem, trzyma w lodówce/na zimno."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Kurczak z porem i marchewką w sosie musztardowo-miodowym + pęczak",
+     "porcje": {
+      "S": "ok. 240 g dania + 120 g pęczaku",
+      "P": "ok. 245 g dania + 175 g pęczaku",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "kurczak-musztardowy-por",
+     "partia_id": "nd-A",
+     "uwagi": "Porcja z zamrażarki (rozmrażana w lodówce od środy rana)."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Mandarynki + orzechy włoskie",
+     "porcje": {
+      "S": "2 mandarynki + 15 g orzechów",
+      "P": "2 mandarynki + 20 g",
+      "L": "2 mandarynki + 15 g"
+     }
+    },
+    {
+     "typ": "kolacja",
+     "godz": "18:45",
+     "miejsce": "dom",
+     "nazwa": "Paluszki z dorsza + łódeczki ziemniaczane + surówka z kiszonej kapusty + dip pomidorowy",
+     "porcje": {
+      "S": "dorsz 120 g (surowy) + ziemniaki 150 g + surówka 80 g + 2 łyżki dipu",
+      "P": "dorsz 130 g + ziemniaki 180 g + surówka 80 g + 2 łyżki dipu",
+      "L": "dorsz 110 g + ziemniaki 130 g + surówka 60 g + 2 łyżki dipu"
+     },
+     "przepis_id": "paluszki-dorsz",
+     "partia_id": "cz-A"
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Kurczak z pęczakiem: zagotować z 1–2 łyżkami wody, zamieszać sos, przełożyć do termosu nagrzanego wrzątkiem 5–10 min."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "rodzaj": "rozmrazanie",
+     "tekst": "Passata na dip z zamrażarki do lodówki",
+     "osoby": [],
+     "godz": "6:30"
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Paluszki z dorsza + łódeczki + surówka + dip",
+     "osoby": [],
+     "godz": "17:50",
+     "opis": "Air fryer: komora 1 dorsz 200°C 11 min, komora 2 ziemniaki 200°C 22 min (synchronizacja). Połowę na piątek.",
+     "przepis_id": "paluszki-dorsz",
+     "partia_id": "cz-A"
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00",
+     "opis": "Jogurt 100 g + mleko 120 ml + owoce ok. 100 g; do lodówki."
+    }
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "posilki": [
+    {
+     "typ": "sniadanie",
+     "godz": "6:15",
+     "miejsce": "dom",
+     "nazwa": "Jajecznica ze szczypiorkiem + pieczywo",
+     "porcje": {
+      "S": "2 jajka + 2 kromki",
+      "P": "3 jajka + 3 kromki",
+      "L": "2 jajka + 2 kromki"
+     },
+     "uwagi": "Robić na świeżo, ok. 10 min; jajka całkowicie ścięte."
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Kanapka z serem żółtym light + jabłko",
+     "porcje": {
+      "S": "2 kromki, 2 plastry sera, 1 jabłko",
+      "L": "1–2 kromki, 2 plastry sera, jabłko"
+     }
+    },
+    {
+     "typ": "ii_sniadanie",
+     "godz": "9:30",
+     "miejsce": "praca",
+     "nazwa": "Koktajl (jogurt + mleko + banan)",
+     "porcje": {
+      "P": "jogurt 100 g + mleko 120 ml + banan ok. 100 g"
+     },
+     "uwagi": "P przygotowuje wieczorem, trzyma w lodówce/na zimno."
+    },
+    {
+     "typ": "obiad",
+     "godz": "12:30",
+     "miejsce": "termos",
+     "nazwa": "Kurczak z porem i marchewką w sosie musztardowo-miodowym + pęczak",
+     "porcje": {
+      "S": "ok. 240 g dania + 120 g pęczaku",
+      "P": "ok. 245 g dania + 175 g pęczaku",
+      "L": "obiad w szkole"
+     },
+     "przepis_id": "kurczak-musztardowy-por",
+     "partia_id": "nd-A",
+     "uwagi": "Porcja z zamrażarki (rozmrażana w lodówce od środy rana)."
+    },
+    {
+     "typ": "podwieczorek",
+     "godz": "15:30",
+     "miejsce": "lunchbox",
+     "nazwa": "Banan + 2 kostki gorzkiej czekolady",
+     "porcje": {
+      "S": "1 banan + 2 kostki",
+      "P": "1 banan + 2 kostki",
+      "L": "1 banan + 2 kostki"
+     }
+    },
+    {
+     "typ": "kolacja",
+     "godz": "18:30",
+     "miejsce": "dom",
+     "nazwa": "Paluszki z dorsza + łódeczki ziemniaczane + surówka z kiszonej kapusty + dip pomidorowy",
+     "porcje": {
+      "S": "dorsz 120 g (surowy) + ziemniaki 150 g + surówka 80 g + 2 łyżki dipu",
+      "P": "dorsz 130 g + ziemniaki 180 g + surówka 80 g + 2 łyżki dipu",
+      "L": "dorsz 110 g + ziemniaki 130 g + surówka 60 g + 2 łyżki dipu"
+     },
+     "przepis_id": "paluszki-dorsz",
+     "partia_id": "cz-A"
+    }
+   ],
+   "czynnosci": [
+    {
+     "rodzaj": "termos",
+     "tekst": "Obiad do termosu",
+     "osoby": [
+      "S"
+     ],
+     "godz": "6:00",
+     "opis": "Kurczak z pęczakiem: zagotować z 1–2 łyżkami wody, zamieszać sos, przełożyć do termosu nagrzanego wrzątkiem 5–10 min."
+    },
+    {
+     "rodzaj": "lunchbox",
+     "tekst": "Spakować II śniadanie i podwieczorek",
+     "osoby": [
+      "S",
+      "L"
+     ],
+     "godz": "6:05",
+     "opis": "Torba termiczna z 2 wkładami chłodzącymi."
+    },
+    {
+     "rodzaj": "gotowanie",
+     "tekst": "Odgrzać paluszki i łódeczki",
+     "osoby": [],
+     "godz": "18:05",
+     "opis": "Air fryer 180–200°C ok. 6 min, do parowania."
+    },
+    {
+     "rodzaj": "inne",
+     "tekst": "Koktajl na jutro",
+     "osoby": [
+      "P"
+     ],
+     "godz": "21:00",
+     "opis": "Jogurt 100 g + mleko 120 ml + owoce ok. 100 g; do lodówki."
+    }
+   ]
+  }
+ ],
+ "zakupy": {
+  "keep_url": "https://keep.google.com/",
+  "dzialy": [
+   {
+    "nazwa": "Mięso i ryby",
+    "pozycje": [
+     "Mięso mielone chude z szynki wieprzowej – 2 × 500 g – BIEDRONKA 11,99 zł za 2 (jeśli ≤10 g tłuszczu/100 g; inaczej mielona pierś z indyka 400 g – BIEDRONKA 9,99 zł, 2–3 opak.)",
+     "Pierś z kurczaka Mega Paka – BIEDRONKA 14,99 zł/kg z kartą (zapas; nadwyżkę zamrozić)"
+    ]
+   },
+   {
+    "nazwa": "Nabiał, jaja, wędlina",
+    "pozycje": [
+     "Jaja M – 24–30 szt. (potrzeba 23)",
+     "Mleko 2% – 2 l; kakao naturalne (sprawdź zapas)",
+     "Jogurt naturalny 2% – ok. 500 g (koktajle P) + serek homogenizowany naturalny 150 g (pasta jajeczna)",
+     "Serek wiejski lekki – 4 × 200 g",
+     "Ser żółty light w plastrach – 2 × 150 g",
+     "Szynka pakowana próżniowo (nie z lady) – 2 małe opak. ~100 g"
+    ]
+   },
+   {
+    "nazwa": "Pieczywo i zboża",
+    "pozycje": [
+     "Chleb żytni razowy – 3 bochenki ~1,8 kg (łącznie z „Chleb zytni” z góry listy; 1 pokroić i zamrozić)",
+     "Spaghetti pełnoziarniste – 500 g",
+     "Kasza jęczmienna pęczak – 300 g (opak. 400 g lub 4 × 100 g)",
+     "Ryż basmati – 200 g (sprawdź zapas)",
+     "Płatki owsiane błyskawiczne 60 g + bułka tarta 40 g (sprawdź zapas)"
+    ]
+   },
+   {
+    "nazwa": "Przetwory",
+    "pozycje": [
+     "Passata – 2 butelki (~1,4 kg) – BIEDRONKA Gusto Bello/Culineo, druga za 1 zł",
+     "Koncentrat pomidorowy – 1 mały słoik",
+     "Ogórki kiszone – ok. 0,7 kg (~10 szt.)",
+     "Musztarda Dijon lub sarepska (sprawdź zapas)"
+    ]
+   },
+   {
+    "nazwa": "Warzywa",
+    "pozycje": [
+     "Marchew – 1,0 kg",
+     "Cebula żółta – 2 × 1 kg – LIDL 4,99 zł za 2 (1+1)",
+     "Por – 2 szt.",
+     "Czosnek – 1 główka",
+     "Ziemniaki – 1 kg",
+     "Kapusta kiszona – 0,5 kg",
+     "Szczypiorek – 1 pęczek (połowę posiekać i zamrozić na piątek)",
+     "Rzodkiewka – 1 pęczek"
+    ]
+   },
+   {
+    "nazwa": "Owoce i orzechy",
+    "pozycje": [
+     "Mandarynki – 2 kg – BIEDRONKA 4,99 zł/kg z kartą (limit 2 kg)",
+     "Jabłka – 2 kg",
+     "Banany – ~1 kg (5 szt.) – BIEDRONKA 3,49 zł/kg w aplikacji",
+     "Kaki – 2 szt. – BIEDRONKA 4,99 zł za 2 (koktajle P; dojrzałe, miękkie)",
+     "Orzechy włoskie – 150 g",
+     "Czekolada gorzka 70% (sprawdź zapas)",
+     "Masło orzechowe 100% (sprawdź zapas, potrzeba ~80 g)",
+     "Pomarańcze – BIEDRONKA 3,49 zł/kg, tylko 6.12 (opcjonalnie)"
+    ]
+   },
+   {
+    "nazwa": "Inne",
+    "pozycje": [
+     "Olej rzepakowy – LIDL Kujawski 3 l 17,97 zł (jeśli kończy się zapas)",
+     "Miód, mąka pszenna (sprawdź zapas)",
+     "Przyprawy: oregano, bazylia, tymianek, majeranek, kminek, papryka słodka i wędzona, liść laurowy, czosnek granulowany (sprawdź zapas)"
+    ]
+   }
+  ]
+ }
+}

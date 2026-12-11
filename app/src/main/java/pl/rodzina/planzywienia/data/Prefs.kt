@@ -11,6 +11,11 @@ class Prefs(context: Context) {
         get() = sp.getString("osoba", "W") ?: "W"
         set(v) = sp.edit().putString("osoba", v).apply()
 
+    /** "auto" (jak telefon), "jasny", "ciemny". */
+    var motyw: String
+        get() = sp.getString("motyw", "auto") ?: "auto"
+        set(v) = sp.edit().putString("motyw", v).apply()
+
     var powiadomienia: Boolean
         get() = sp.getBoolean("powiadomienia", true)
         set(v) = sp.edit().putBoolean("powiadomienia", v).apply()

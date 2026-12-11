@@ -3,6 +3,10 @@
 package pl.rodzina.planzywienia.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -26,6 +30,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -48,8 +53,26 @@ import java.text.SimpleDateFormat
 import java.time.LocalDate
 import java.util.Date
 
-private val KolumnyTygodnia = listOf("sniadanie" to "Śniadanie", "obiad" to "Obiad", "kolacja" to "Kolacja")
+private val WierszeTygodnia = listOf(
+    "sniadanie" to "Śniad.",
+    "ii_sniadanie" to "II śn.",
+    "obiad" to "Obiad",
+    "podwieczorek" to "Podw.",
+    "kolacja" to "Kolacja",
+    "przekaska" to "Przek.",
+)
+private val SzerEtykiety = 58.dp
+private val SzerDnia = 124.dp
+private val SzerSesji = 40.dp
+private val Odstep = 5.dp
 
+private fun zakres(plan: Plan): String {
+    val od = runCatching { LocalDate.parse(plan.tydzien.od) }.getOrNull()
+    val doD = runCatching { LocalDate.parse(plan.tydzien.doDnia) }.getOrNull()
+    return if (od != null && doD != null) "${od.dayOfMonth}.${od.monthValue}–${doD.dayOfMonth}.${doD.monthValue}" else plan.tydzien.od
+}
+
+/** Siatka tygodnia: wiersze = posiłki, kolumny = dni (przewijane w bok, etykiety stoją w miejscu). */
 @Composable
 fun EkranTydzien(stan: UiState, onDzien: (LocalDate) -> Unit, onSesja: (String) -> Unit) {
     val a = LocalAkcenty.current
@@ -58,120 +81,150 @@ fun EkranTydzien(stan: UiState, onDzien: (LocalDate) -> Unit, onSesja: (String) 
         runCatching { !LocalDate.parse(it.tydzien.doDnia).isBefore(dzis) }.getOrDefault(true)
     }.ifEmpty { stan.dane.plany.takeLast(1) }
 
-    LazyColumn(
-        Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(12.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp),
-    ) {
-        item { Text("Tydzień", style = MaterialTheme.typography.headlineLarge, modifier = Modifier.padding(4.dp)) }
-        if (plany.isEmpty()) item { Karta(Modifier.fillMaxWidth()) { Text("Brak planu.") } }
-        plany.forEach { plan ->
-            item {
-                Column(Modifier.padding(horizontal = 4.dp, vertical = 6.dp)) {
-                    Text(
-                        "${zakres(plan)} · plan v${plan.wersja}".uppercase(PL),
-                        style = MaterialTheme.typography.labelMedium, color = a.tekstPomocniczy,
-                    )
-                    if (plan.tydzien.tytul.isNotBlank()) Text(plan.tydzien.tytul, style = MaterialTheme.typography.titleMedium)
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(start = 10.dp, end = 0.dp, top = 16.dp, bottom = 24.dp)) {
+        Text("Tydzień", style = MaterialTheme.typography.headlineLarge, modifier = Modifier.padding(horizontal = 6.dp))
+        if (plany.isEmpty()) {
+            Karta(Modifier.fillMaxWidth().padding(end = 10.dp)) { Text("Brak planu.") }
+        }
+        plany.forEach { plan -> SiatkaTygodnia(plan, stan, onDzien, onSesja) }
+        Text(
+            "Kolorowy pasek = ta sama partia. Kropki = posiłek tylko dla wskazanych osób. Dotknij komórki, aby otworzyć dzień.",
+            style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
+            modifier = Modifier.padding(start = 6.dp, end = 16.dp, top = 8.dp),
+        )
+    }
+}
+
+@Composable
+private fun SiatkaTygodnia(plan: Plan, stan: UiState, onDzien: (LocalDate) -> Unit, onSesja: (String) -> Unit) {
+    val a = LocalAkcenty.current
+    val dzis = LocalDate.now()
+    val od = runCatching { LocalDate.parse(plan.tydzien.od) }.getOrNull() ?: return
+    val doDnia = runCatching { LocalDate.parse(plan.tydzien.doDnia) }.getOrNull() ?: return
+    val dni = generateSequence(od) { it.plusDays(1) }.takeWhile { !it.isAfter(doDnia) }.toList()
+    val osoba = stan.osoba
+    fun posilki(d: LocalDate) = plan.dni.firstOrNull { it.data == d.toString() }?.posilki.orEmpty()
+        .filter { p -> osoba == "W" || p.porcje.isEmpty() || p.porcje.containsKey(osoba) }
+    fun tylkoSesja(d: LocalDate) = plan.dni.none { it.data == d.toString() } && plan.sesje.any { it.data == d.toString() }
+    val typy = WierszeTygodnia.filter { (typ, _) -> dni.any { d -> posilki(d).any { it.typ.equals(typ, ignoreCase = true) } } }
+
+    val przewijanie = rememberScrollState()
+    val gestosc = LocalDensity.current
+    LaunchedEffect(plan.tydzien.od, plan.wersja) {
+        val i = dni.indexOf(dzis)
+        if (i > 0) {
+            val px = with(gestosc) {
+                dni.take(i).sumOf { (if (tylkoSesja(it)) SzerSesji else SzerDnia).roundToPx() + Odstep.roundToPx() }
+            }
+            przewijanie.scrollTo(px)
+        }
+    }
+
+    Column(Modifier.padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(Odstep)) {
+        Text(
+            "${zakres(plan)} · plan v${plan.wersja} · przesuń w bok".uppercase(PL),
+            style = MaterialTheme.typography.labelMedium, color = a.tekstPomocniczy,
+            modifier = Modifier.padding(start = 6.dp, bottom = 2.dp),
+        )
+        // Nagłówki dni
+        Row(Modifier.height(IntrinsicSize.Min)) {
+            Spacer(Modifier.width(SzerEtykiety))
+            Row(Modifier.horizontalScroll(przewijanie), horizontalArrangement = Arrangement.spacedBy(Odstep)) {
+                dni.forEach { d -> NaglowekDnia(plan, d, tylkoSesja(d), onDzien, onSesja) }
+                Spacer(Modifier.width(10.dp))
+            }
+        }
+        // Wiersze posiłków
+        typy.forEach { (typ, etykieta) ->
+            Row(Modifier.height(IntrinsicSize.Min)) {
+                Text(
+                    etykieta.uppercase(PL),
+                    style = MaterialTheme.typography.labelSmall, color = a.tekstPomocniczy,
+                    modifier = Modifier.width(SzerEtykiety).padding(top = 8.dp, end = 4.dp),
+                )
+                Row(Modifier.horizontalScroll(przewijanie), horizontalArrangement = Arrangement.spacedBy(Odstep)) {
+                    dni.forEach { d ->
+                        if (tylkoSesja(d)) {
+                            Spacer(Modifier.width(SzerSesji).fillMaxHeight().background(a.gotuj.tlo, RoundedCornerShape(12.dp)))
+                        } else {
+                            KomorkaPosilku(plan, d, posilki(d).filter { it.typ.equals(typ, ignoreCase = true) }, stan, onDzien)
+                        }
+                    }
+                    Spacer(Modifier.width(10.dp))
                 }
             }
-            item {
-                Row(Modifier.padding(start = 72.dp)) {
-                    KolumnyTygodnia.forEach { (_, n) ->
-                        Text(n.uppercase(PL), style = MaterialTheme.typography.labelSmall, color = a.tekstPomocniczy, modifier = Modifier.weight(1f))
+        }
+    }
+}
+
+@Composable
+private fun NaglowekDnia(plan: Plan, d: LocalDate, tylkoSesja: Boolean, onDzien: (LocalDate) -> Unit, onSesja: (String) -> Unit) {
+    val a = LocalAkcenty.current
+    val sesja = plan.sesje.firstOrNull { it.data == d.toString() }
+    val dzis = d == LocalDate.now()
+    val (tlo, tekst) = when {
+        dzis -> MaterialTheme.colorScheme.primary to MaterialTheme.colorScheme.onPrimary
+        sesja != null -> a.gotuj.tlo to a.gotuj.tekst
+        else -> a.karta to MaterialTheme.colorScheme.onSurface
+    }
+    Column(
+        Modifier.width(if (tylkoSesja) SzerSesji else SzerDnia).fillMaxHeight()
+            .background(tlo, RoundedCornerShape(12.dp))
+            .border(1.dp, a.obramowanie, RoundedCornerShape(12.dp))
+            .clickable { if (sesja != null && tylkoSesja) onSesja(sesja.data) else onDzien(d) }
+            .padding(horizontal = if (tylkoSesja) 4.dp else 8.dp, vertical = 6.dp),
+    ) {
+        if (tylkoSesja) {
+            Text(dzienKrotki(d), style = MaterialTheme.typography.labelLarge, color = tekst)
+            Text("${d.dayOfMonth}", style = MaterialTheme.typography.labelLarge, color = tekst)
+        } else {
+            Text("${dzienKrotki(d)} ${d.dayOfMonth}.${d.monthValue}", style = MaterialTheme.typography.titleSmall, color = tekst)
+            val pod = listOfNotNull(
+                if (dzis) "dziś" else null,
+                sesja?.let { "gotowanie" + (it.czasMin?.let { m -> " $m min" } ?: "") },
+            ).joinToString(" · ")
+            if (pod.isNotEmpty()) Text(pod, style = MaterialTheme.typography.labelSmall, color = tekst)
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun KomorkaPosilku(plan: Plan, d: LocalDate, posilki: List<pl.rodzina.planzywienia.data.Posilek>, stan: UiState, onDzien: (LocalDate) -> Unit) {
+    val a = LocalAkcenty.current
+    val kolor = posilki.firstNotNullOfOrNull { kolorPartii(plan, it.partiaId) }
+    Row(
+        Modifier.width(SzerDnia).fillMaxHeight()
+            .background(a.karta, RoundedCornerShape(12.dp))
+            .border(1.dp, a.obramowanie, RoundedCornerShape(12.dp))
+            .clickable { onDzien(d) },
+    ) {
+        if (kolor != null) {
+            Spacer(Modifier.width(5.dp).fillMaxHeight().background(kolor, RoundedCornerShape(topStart = 12.dp, bottomStart = 12.dp)))
+        }
+        Column(Modifier.padding(horizontal = 7.dp, vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (posilki.isEmpty()) {
+                Text("—", style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy)
+            } else {
+                posilki.firstOrNull()?.godz?.let {
+                    Text(it, style = MaterialTheme.typography.labelSmall, color = a.tekstPomocniczy)
+                }
+                posilki.forEach { p ->
+                    val nazwa = p.nazwa ?: p.przepisId?.let { stan.dane.przepisy[it]?.nazwa } ?: "—"
+                    val osoby = p.porcje.keys.toList()
+                    val czesc = stan.osoba == "W" && osoby.isNotEmpty() && osoby.size < osobyPlanu(plan).size
+                    Row(verticalAlignment = Alignment.Top) {
+                        if (czesc) {
+                            Row(Modifier.padding(top = 4.dp, end = 3.dp), horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+                                osoby.forEach { KropkaOsoby(it) }
+                            }
+                        }
+                        Text(nazwa, style = MaterialTheme.typography.bodySmall)
                     }
                 }
             }
-            val od = runCatching { LocalDate.parse(plan.tydzien.od) }.getOrNull()
-            val doDnia = runCatching { LocalDate.parse(plan.tydzien.doDnia) }.getOrNull()
-            if (od != null && doDnia != null) {
-                val dni = generateSequence(od) { it.plusDays(1) }.takeWhile { !it.isAfter(doDnia) }.toList()
-                items(dni) { d -> WierszDnia(plan, d, stan, onDzien, onSesja) }
-            }
-            item {
-                Text(
-                    "Kolorowy pasek = ta sama partia. Dotknij dnia, aby zobaczyć szczegóły i porcje.",
-                    style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
-                    modifier = Modifier.padding(4.dp),
-                )
-            }
         }
     }
-}
-
-private fun zakres(plan: Plan): String {
-    val od = runCatching { LocalDate.parse(plan.tydzien.od) }.getOrNull()
-    val doD = runCatching { LocalDate.parse(plan.tydzien.doDnia) }.getOrNull()
-    return if (od != null && doD != null) "${od.dayOfMonth}.${od.monthValue}–${doD.dayOfMonth}.${doD.monthValue}" else plan.tydzien.od
-}
-
-@Composable
-private fun WierszDnia(plan: Plan, d: LocalDate, stan: UiState, onDzien: (LocalDate) -> Unit, onSesja: (String) -> Unit) {
-    val a = LocalAkcenty.current
-    val dzien = plan.dni.firstOrNull { it.data == d.toString() }
-    val sesja = plan.sesje.firstOrNull { it.data == d.toString() }
-    val dzis = d == LocalDate.now()
-    val tloDnia = when {
-        sesja != null -> MaterialTheme.colorScheme.secondary
-        dzis -> MaterialTheme.colorScheme.primary
-        else -> a.karta
-    }
-    val tekstDnia = if (sesja != null || dzis) Color.White else MaterialTheme.colorScheme.onSurface
-    Row(
-        Modifier.fillMaxWidth().height(IntrinsicSize.Min),
-        horizontalArrangement = Arrangement.spacedBy(4.dp),
-    ) {
-        Column(
-            Modifier.width(64.dp).fillMaxHeight()
-                .background(tloDnia, RoundedCornerShape(12.dp))
-                .border(1.dp, a.obramowanie, RoundedCornerShape(12.dp))
-                .clickable { if (sesja != null && dzien == null) onSesja(sesja.data) else onDzien(d) }
-                .padding(8.dp),
-        ) {
-            Text("${dzienKrotki(d)} ${d.dayOfMonth}", style = MaterialTheme.typography.titleSmall, color = tekstDnia)
-            val pod = when {
-                sesja != null -> "gotowanie"
-                dzis -> "dziś"
-                else -> null
-            }
-            pod?.let { Text(it, style = MaterialTheme.typography.labelSmall, color = tekstDnia) }
-        }
-        if (dzien == null) {
-            Box3(Modifier.weight(3f).fillMaxHeight(), a.gotuj.tlo) {
-                Text(
-                    if (sesja != null) "Sesja gotowania" + (sesja.czasMin?.let { " · ok. ${it / 60} h ${it % 60} min" } ?: "")
-                    else "Dzień wolny od planu",
-                    style = MaterialTheme.typography.bodySmall, color = a.gotuj.tekst,
-                )
-            }
-        } else {
-            KolumnyTygodnia.forEach { (typ, _) ->
-                val p = dzien.posilki.firstOrNull { it.typ.equals(typ, ignoreCase = true) }
-                val nazwa = p?.nazwa ?: p?.przepisId?.let { stan.dane.przepisy[it]?.nazwa } ?: ""
-                val kolor = kolorPartii(plan, p?.partiaId)
-                Row(
-                    Modifier.weight(1f).fillMaxHeight()
-                        .background(a.karta, RoundedCornerShape(12.dp))
-                        .border(1.dp, a.obramowanie, RoundedCornerShape(12.dp))
-                        .clickable { onDzien(d) },
-                ) {
-                    if (kolor != null) Spacer(Modifier.width(5.dp).fillMaxHeight().background(kolor, RoundedCornerShape(topStart = 12.dp, bottomStart = 12.dp)))
-                    Text(
-                        nazwa, style = MaterialTheme.typography.bodySmall, maxLines = 3, overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.padding(horizontal = 7.dp, vertical = 6.dp),
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun Box3(modifier: Modifier, tlo: Color, content: @Composable () -> Unit) {
-    Row(
-        modifier.background(tlo, RoundedCornerShape(12.dp)).padding(horizontal = 10.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) { content() }
 }
 
 @Composable
@@ -217,6 +270,7 @@ fun EkranUstawienia(
     onWstecz: () -> Unit,
     onOsoba: (String) -> Unit,
     onPowiadomienia: (Boolean) -> Unit,
+    onMotyw: (String) -> Unit,
     onSynchronizuj: () -> Unit,
 ) {
     val a = LocalAkcenty.current
@@ -231,6 +285,17 @@ fun EkranUstawienia(
         Row(Modifier.horizontalScroll(rememberScrollState())) { WierszOsob(osobyPlanu(plan), stan.osoba, onOsoba) }
         Text(
             "Wybór osoby filtruje porcje, posiłki i przypomnienia na tym telefonie.",
+            style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
+        )
+        HorizontalDivider()
+        Text("Motyw", style = MaterialTheme.typography.titleMedium)
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            listOf("auto" to "Automatyczny", "jasny" to "Jasny", "ciemny" to "Ciemny").forEach { (id, nazwa) ->
+                FilterChip(selected = stan.motyw == id, onClick = { onMotyw(id) }, label = { Text(nazwa) })
+            }
+        }
+        Text(
+            "Automatyczny – jak ustawienia telefonu.",
             style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
         )
         HorizontalDivider()

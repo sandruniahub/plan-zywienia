@@ -109,6 +109,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                     onWstecz = { ustawienia = false },
                     onOsoba = vm::ustawOsobe,
                     onPowiadomienia = vm::ustawPowiadomienia,
+                    onMotyw = vm::ustawMotyw,
                     onSynchronizuj = { vm.odswiez() },
                 )
                 else -> PullToRefreshBox(
