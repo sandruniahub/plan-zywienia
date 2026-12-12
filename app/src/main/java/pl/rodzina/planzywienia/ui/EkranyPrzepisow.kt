@@ -36,6 +36,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
@@ -193,8 +194,13 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
         onDispose { widok.keepScreenOn = false }
     }
     val duze = if (tryb) 1.2f else 1f
+    val lektor = rememberLektor()
+    var biezacy by rememberSaveable { mutableStateOf(-1) }
+    DisposableEffect(tryb) { onDispose { lektor.stop() } }
+    val krokTekst: (Int) -> String = { i -> p.kroki.getOrNull(i)?.let { tekstKroku(i + 1, it.tekst, it.min) } ?: "" }
 
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(Modifier.fillMaxSize()) {
+    LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(
                 Modifier.fillMaxWidth()
@@ -226,6 +232,11 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
         item {
             Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("Składniki", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                if (tryb && lektor.gotowy) {
+                    TextButton(onClick = {
+                        lektor.mow("Składniki: " + p.skladniki.joinToString(". ") { s -> "${s.nazwa}, ${formatIlosc(s.ilosc, mnoznik, s.jednostka)}" } + ".")
+                    }) { Text("Czytaj") }
+                }
                 if (partia != null) Etykieta("partia ${formatMnoznik(mnoznik)}", Plakietka(MaterialTheme.colorScheme.surfaceVariant, a.tekstPomocniczy))
             }
         }
@@ -262,7 +273,10 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
         items(p.kroki.withIndex().toList()) { (i, k) ->
             val klucz = "krok|${p.id}|${partiaId ?: "-"}|$i"
             val ok = klucz in stan.odhaczone
-            Karta(Modifier.fillMaxWidth().padding(horizontal = 16.dp).clickable { onPrzelacz(klucz) }) {
+            Karta(
+                Modifier.fillMaxWidth().padding(horizontal = 16.dp).clickable { onPrzelacz(klucz) },
+                ramka = if (tryb && i == biezacy) MaterialTheme.colorScheme.primary else null,
+            ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Box(
                         Modifier.size(30.dp).background(
@@ -287,6 +301,17 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
         p.przechowywanie?.let { t -> item { Uwaga("Przechowywanie", t, a.rozmroz) } }
         p.naszeZmiany?.let { t -> item { Uwaga("Nasze zmiany względem oryginału", t, a.lunchbox) } }
     }
+    if (tryb) {
+        PanelLektora(
+            lektor = lektor, liczbaKrokow = p.kroki.size, biezacy = biezacy,
+            onBiezacy = { biezacy = it }, tekst = krokTekst,
+            onZrobione = { i ->
+                val klucz = "krok|${p.id}|${partiaId ?: "-"}|$i"
+                if (klucz !in stan.odhaczone) onPrzelacz(klucz)
+            },
+        )
+    }
+    }
 }
 
 @Composable
@@ -310,7 +335,11 @@ fun EkranSesja(stan: UiState, data: String, onWstecz: () -> Unit, onPrzepis: (St
         widok.keepScreenOn = true
         onDispose { widok.keepScreenOn = false }
     }
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    val lektor = rememberLektor()
+    var biezacy by rememberSaveable { mutableStateOf(-1) }
+    val kroki = sesja?.kroki.orEmpty()
+    Column(Modifier.fillMaxSize()) {
+    LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onWstecz) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Wróć") }
@@ -361,10 +390,13 @@ fun EkranSesja(stan: UiState, data: String, onWstecz: () -> Unit, onPrzepis: (St
             }
         }
         if (sesja.kroki.isNotEmpty()) item { Text("Kolejność pracy", style = MaterialTheme.typography.titleLarge) }
-        items(sesja.kroki) { k ->
+        items(sesja.kroki.withIndex().toList()) { (i, k) ->
             val klucz = "ses|${sesja.data}|${k.nr}"
             val ok = klucz in stan.odhaczone
-            Karta(Modifier.fillMaxWidth().clickable { onPrzelacz(klucz) }) {
+            Karta(
+                Modifier.fillMaxWidth().clickable { onPrzelacz(klucz) },
+                ramka = if (i == biezacy) MaterialTheme.colorScheme.primary else null,
+            ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Checkbox(checked = ok, onCheckedChange = { onPrzelacz(klucz) })
                     Text(
@@ -376,5 +408,18 @@ fun EkranSesja(stan: UiState, data: String, onWstecz: () -> Unit, onPrzepis: (St
                 }
             }
         }
+    }
+    if (kroki.isNotEmpty()) {
+        PanelLektora(
+            lektor = lektor, liczbaKrokow = kroki.size, biezacy = biezacy,
+            onBiezacy = { biezacy = it },
+            tekst = { i -> kroki.getOrNull(i)?.let { tekstKroku(it.nr, it.tekst, it.min) } ?: "" },
+            onZrobione = { i ->
+                val k = kroki.getOrNull(i) ?: return@PanelLektora
+                val klucz = "ses|$data|${k.nr}"
+                if (klucz !in stan.odhaczone) onPrzelacz(klucz)
+            },
+        )
+    }
     }
 }

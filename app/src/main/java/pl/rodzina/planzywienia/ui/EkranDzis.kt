@@ -35,6 +35,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
@@ -96,6 +100,8 @@ fun EkranDzis(
         .filter { p -> osoba == "W" || p.porcje.isEmpty() || p.porcje.containsKey(osoba) }
         .sortedBy { it.godz?.let { g -> pl.rodzina.planzywienia.work.Przypomnienia.normalizujGodzine(g) } ?: "99" }
     val sesjaDzis = plan?.sesje?.firstOrNull { it.data == dzien.toString() }
+    var uwagaDo by remember { mutableStateOf<Posilek?>(null) }
+    uwagaDo?.let { p -> DialogUwagi(p, dzien, plan, stan) { uwagaDo = null } }
 
     LazyColumn(
         Modifier.fillMaxSize(),
@@ -191,13 +197,13 @@ fun EkranDzis(
                 }
             }
         }
-        items(posilki) { p -> KartaPosilku(p, plan, stan, onPrzepis) }
+        items(posilki) { p -> KartaPosilku(p, plan, stan, onPrzepis, onUwaga = { uwagaDo = p }) }
         dzienPlanu?.notatka?.let { n -> item { Text(n, style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy) } }
     }
 }
 
 @Composable
-private fun KartaPosilku(p: Posilek, plan: Plan?, stan: UiState, onPrzepis: (String, String?) -> Unit) {
+private fun KartaPosilku(p: Posilek, plan: Plan?, stan: UiState, onPrzepis: (String, String?) -> Unit, onUwaga: () -> Unit) {
     val a = LocalAkcenty.current
     val przepis = p.przepisId?.let { stan.dane.przepisy[it] }
     val nazwa = p.nazwa ?: przepis?.nazwa ?: "—"
@@ -237,8 +243,13 @@ private fun KartaPosilku(p: Posilek, plan: Plan?, stan: UiState, onPrzepis: (Str
                         }
                     }
                     p.uwagi?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy, modifier = Modifier.padding(top = 6.dp)) }
-                    if (przepis != null) {
-                        Text("Przepis", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary, modifier = Modifier.padding(top = 6.dp))
+                    Row(Modifier.padding(top = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+                        if (przepis != null) {
+                            Text("Przepis", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.padding(top = 4.dp, end = 16.dp))
+                        }
+                        Spacer(Modifier.weight(1f))
+                        TextButton(onClick = onUwaga) { Text("Uwaga") }
                     }
                 }
             }
