@@ -30,7 +30,7 @@ data class Snapshot(
     }
 }
 
-data class NowaWersja(val nazwa: String, val kod: Int, val link: String)
+data class NowaWersja(val nazwa: String, val kod: Int, val link: String, val id: String = "")
 
 data class WynikSynchronizacji(val zmiany: Boolean, val bledy: List<String>)
 
@@ -58,7 +58,7 @@ class PlanRepository(private val context: Context) {
             plany = plany.sortedBy { it.tydzien.od },
             przepisy = baza?.przepisy?.associateBy { it.id } ?: emptyMap(),
             wersjaPrzepisow = baza?.wersja ?: 0,
-            nowaAplikacja = prefs.nowaWersja(),
+            nowaAplikacja = prefs.nowaWersja()?.takeIf { it.kod > BuildConfig.VERSION_CODE },
         )
     }
 
@@ -143,7 +143,7 @@ class PlanRepository(private val context: Context) {
                     .maxByOrNull { it.second }
                 if (najnowszy != null && najnowszy.second > BuildConfig.VERSION_CODE) {
                     prefs.zapiszNowaWersje(NowaWersja(najnowszy.first.name, najnowszy.second,
-                        "https://drive.google.com/file/d/${najnowszy.first.id}/view"))
+                        "https://drive.google.com/file/d/${najnowszy.first.id}/view", najnowszy.first.id))
                 } else prefs.zapiszNowaWersje(null)
             }
         }

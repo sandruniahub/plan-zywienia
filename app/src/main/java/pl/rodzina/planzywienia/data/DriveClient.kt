@@ -58,6 +58,23 @@ class DriveClient(private val context: Context) {
         return get(url.toString())
     }
 
+    /** Pobiera plik binarny (np. APK) do wskazanego pliku; zapis przez plik tymczasowy. */
+    fun downloadTo(fileId: String, cel: java.io.File) {
+        val url = "https://www.googleapis.com/drive/v3/files/$fileId".toHttpUrl().newBuilder()
+            .addQueryParameter("alt", "media")
+            .addQueryParameter("key", BuildConfig.DRIVE_API_KEY)
+            .build()
+        val builder = Request.Builder().url(url).header("X-Android-Package", context.packageName)
+        certSha1?.let { builder.header("X-Android-Cert", it) }
+        http.newCall(builder.build()).execute().use { response ->
+            if (!response.isSuccessful) throw IOException("Dysk Google: błąd ${response.code} przy pobieraniu aktualizacji")
+            val tmp = java.io.File(cel.path + ".tmp")
+            response.body?.byteStream()?.use { wej -> tmp.outputStream().use { wej.copyTo(it) } }
+                ?: throw IOException("Pusta odpowiedź Dysku")
+            if (!tmp.renameTo(cel)) throw IOException("Nie udało się zapisać pliku aktualizacji")
+        }
+    }
+
     private fun get(url: String): String {
         val builder = Request.Builder().url(url)
             .header("X-Android-Package", context.packageName)

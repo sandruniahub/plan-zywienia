@@ -104,11 +104,12 @@ fun EkranUstawienia(
     onPowiadomienia: (Boolean) -> Unit,
     onMotyw: (String) -> Unit,
     onSynchronizuj: () -> Unit,
+    onAktualizuj: () -> Unit = {},
 ) {
     val a = LocalAkcenty.current
     val ctx = LocalContext.current
     val plan = stan.dane.planNa(LocalDate.now()) ?: stan.dane.plany.lastOrNull()
-    Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = onWstecz) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Wróć") }
             Text("Ustawienia", style = MaterialTheme.typography.headlineMedium)
@@ -137,6 +138,24 @@ fun EkranUstawienia(
                 Text("Rozmrażanie, termos, gotowanie – o godzinach z planu.", style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy)
             }
             Switch(checked = stan.powiadomienia, onCheckedChange = onPowiadomienia)
+        }
+        HorizontalDivider()
+        val zgoda = pl.rodzina.planzywienia.work.Aktualizacja.mozeInstalowac(ctx)
+        Text("Aktualizacje aplikacji", style = MaterialTheme.typography.titleMedium)
+        Text(
+            if (zgoda) "Automatyczne – nowe wersje z Dysku instalują się same (przy pierwszej Android może poprosić o potwierdzenie)."
+            else "Wyłączone – brak zgody na instalowanie aplikacji. Stuknij przycisk i włącz „Zezwalaj z tego źródła”.",
+            style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
+        )
+        val nowa = stan.dane.nowaAplikacja
+        Button(onClick = onAktualizuj, modifier = Modifier.fillMaxWidth(), enabled = !zgoda || nowa != null) {
+            Text(
+                when {
+                    !zgoda -> "Zezwól na automatyczne aktualizacje"
+                    nowa != null -> "Zainstaluj wersję ${nowa.nazwa.removePrefix("PlanZywienia-").removeSuffix(".apk")}"
+                    else -> "Masz najnowszą wersję"
+                }
+            )
         }
         HorizontalDivider()
         Button(onClick = onSynchronizuj, enabled = !stan.synchronizacja, modifier = Modifier.fillMaxWidth()) {

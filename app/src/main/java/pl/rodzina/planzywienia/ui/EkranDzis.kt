@@ -76,6 +76,7 @@ fun EkranDzis(
     onPrzepis: (String, String?) -> Unit,
     onSesja: (String) -> Unit,
     onUstawienia: () -> Unit,
+    onAktualizuj: () -> Unit = {},
 ) {
     val dane = stan.dane
     val plan = dane.planNa(dzien)
@@ -126,8 +127,7 @@ fun EkranDzis(
         if (dane.demo) item { Baner("Dane przykładowe. Prawdziwy plan pojawi się po pierwszej synchronizacji z Dyskiem Google.") }
         dane.nowaAplikacja?.let { nowa ->
             item {
-                val uri = LocalUriHandler.current
-                Baner("Dostępna nowa wersja aplikacji (${nowa.nazwa}).", "Pobierz") { runCatching { uri.openUri(nowa.link) } }
+                Baner("Dostępna nowa wersja aplikacji (${nowa.nazwa.removePrefix("PlanZywienia-").removeSuffix(".apk")}).", "Zainstaluj") { onAktualizuj() }
             }
         }
         if (dzienPlanu == null) {

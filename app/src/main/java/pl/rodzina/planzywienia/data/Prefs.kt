@@ -31,15 +31,15 @@ class Prefs(context: Context) {
 
     fun nowaWersja(): NowaWersja? {
         val nazwa = sp.getString("apk_nazwa", null) ?: return null
-        return NowaWersja(nazwa, sp.getInt("apk_kod", 0), sp.getString("apk_link", "") ?: "")
+        return NowaWersja(nazwa, sp.getInt("apk_kod", 0), sp.getString("apk_link", "") ?: "", sp.getString("apk_id", "") ?: "")
     }
 
     fun zapiszNowaWersje(w: NowaWersja?) {
         sp.edit().apply {
             if (w == null) {
-                remove("apk_nazwa"); remove("apk_kod"); remove("apk_link")
+                remove("apk_nazwa"); remove("apk_kod"); remove("apk_link"); remove("apk_id")
             } else {
-                putString("apk_nazwa", w.nazwa); putInt("apk_kod", w.kod); putString("apk_link", w.link)
+                putString("apk_nazwa", w.nazwa); putInt("apk_kod", w.kod); putString("apk_link", w.link); putString("apk_id", w.id)
             }
         }.apply()
     }

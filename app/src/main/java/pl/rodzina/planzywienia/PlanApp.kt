@@ -11,5 +11,6 @@ class PlanApp : Application() {
         Powiadomienia.utworzKanaly(this)
         SyncWorker.zaplanuj(this)
         Przypomnienia.zaplanuj(this)
+        pl.rodzina.planzywienia.work.Aktualizacja.zaplanuj(this)
     }
 }

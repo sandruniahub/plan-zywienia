@@ -11,6 +11,7 @@ import kotlinx.coroutines.launch
 import pl.rodzina.planzywienia.data.PlanRepository
 import pl.rodzina.planzywienia.data.Prefs
 import pl.rodzina.planzywienia.data.Snapshot
+import pl.rodzina.planzywienia.work.Aktualizacja
 import pl.rodzina.planzywienia.work.Przypomnienia
 
 data class UiState(
@@ -68,7 +69,17 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
                 )
             }
             Przypomnienia.zaplanuj(getApplication())
+            Aktualizacja.zaplanuj(getApplication())
         }
+    }
+
+    /** Ręczne uruchomienie aktualizacji (baner / Ustawienia). Zwraca false, gdy brak zgody na instalowanie. */
+    fun zainstalujAktualizacje(): Boolean {
+        val ctx = getApplication<Application>()
+        if (!Aktualizacja.mozeInstalowac(ctx)) return false
+        Aktualizacja.zaplanuj(ctx)
+        _stan.update { it.copy(komunikat = "Pobieram nową wersję – instalacja za chwilę.") }
+        return true
     }
 
     fun ustawOsobe(id: String) {

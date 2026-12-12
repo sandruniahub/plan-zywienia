@@ -3,6 +3,8 @@
 package pl.rodzina.planzywienia.ui
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.ui.platform.LocalContext
+import pl.rodzina.planzywienia.work.Aktualizacja
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.graphics.Color
@@ -89,6 +91,11 @@ fun AplikacjaPlan(vm: PlanViewModel) {
     }
 
     val nakladka = przepis != null || sesja != null || ustawienia
+    val kontekst = LocalContext.current
+    // Baner / Ustawienia: zainstaluj nową wersję; bez zgody na instalowanie – otwórz ustawienia systemu.
+    val aktualizuj: () -> Unit = {
+        if (!vm.zainstalujAktualizacje()) runCatching { kontekst.startActivity(Aktualizacja.intencjaZgody(kontekst)) }
+    }
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -117,6 +124,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                     onOsoba = vm::ustawOsobe,
                     onPowiadomienia = vm::ustawPowiadomienia,
                     onMotyw = vm::ustawMotyw,
+                    onAktualizuj = aktualizuj,
                     onSynchronizuj = { vm.odswiez() },
                 )
                 else -> PullToRefreshBox(
@@ -134,6 +142,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                             onPrzepis = otworzPrzepis,
                             onSesja = { sesja = it },
                             onUstawienia = { ustawienia = true },
+                            onAktualizuj = aktualizuj,
                         )
                         1 -> EkranTydzien(stan, onDzien = { dzien = it.toString(); zakladka = 0 }, onSesja = { sesja = it }, onPrzepis = otworzPrzepis)
                         2 -> EkranPrzepisy(stan, onPrzepis = otworzPrzepis, onSesja = { sesja = it })

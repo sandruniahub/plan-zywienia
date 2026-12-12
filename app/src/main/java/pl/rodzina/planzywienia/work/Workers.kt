@@ -63,6 +63,22 @@ object Powiadomienia {
             .build()
         NotificationManagerCompat.from(context).notify(id, n)
     }
+
+    /** Powiadomienie, którego stuknięcie uruchamia podaną akcję (np. instalator, ustawienia). */
+    fun pokazZAkcja(context: Context, kanal: String, id: Int, tytul: String, tekst: String, akcja: PendingIntent) {
+        if (Build.VERSION.SDK_INT >= 33 &&
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) return
+        val n = NotificationCompat.Builder(context, kanal)
+            .setSmallIcon(R.drawable.ic_launcher_monochrome)
+            .setContentTitle(tytul)
+            .setContentText(tekst)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(tekst))
+            .setContentIntent(akcja)
+            .setAutoCancel(true)
+            .build()
+        NotificationManagerCompat.from(context).notify(id, n)
+    }
 }
 
 /** Co ~6 h pobiera plan z Dysku i odświeża przypomnienia. */
@@ -76,6 +92,7 @@ class SyncWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, 
                     "Zaktualizowano plan", "Na telefonie jest nowa wersja planu żywienia.")
             }
             Przypomnienia.zaplanuj(applicationContext)
+            Aktualizacja.zaplanuj(applicationContext)
             Result.success()
         } catch (e: Exception) {
             Result.retry()
