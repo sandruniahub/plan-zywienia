@@ -9,6 +9,11 @@ plugins {
 val driveFolderId = "1TRMwoCQPgKjS9gqo3ZZdK_SiW-5t19FC"
 // Klucz API Google Drive – z sekretu repozytorium DRIVE_API_KEY (GitHub Actions).
 val driveApiKey = System.getenv("DRIVE_API_KEY") ?: ""
+// Arkusz „Plan żywienia – wspólne” (Google Apps Script, od 1.0.10): uwagi, oceny, wspólne odhaczanie.
+// Pusty URL = funkcje wyłączone (uwagi idą e-mailem, odhaczenia tylko na telefonie).
+val arkuszUrl = ""
+// Hasło wspólne ze skryptem (stała TOKEN w Kod.gs). Nie chroni danych przed kimś, kto rozpakuje APK – tylko przed przypadkowymi wpisami.
+val arkuszToken = "c2d2aa99cfab3344fd468c885b312803"
 val keystorePassword: String? = System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
 
 android {
@@ -23,6 +28,8 @@ android {
         versionName = "1.0." + (System.getenv("VERSION_CODE") ?: "0")
         buildConfigField("String", "DRIVE_FOLDER_ID", "\"$driveFolderId\"")
         buildConfigField("String", "DRIVE_API_KEY", "\"$driveApiKey\"")
+        buildConfigField("String", "ARKUSZ_URL", "\"$arkuszUrl\"")
+        buildConfigField("String", "ARKUSZ_TOKEN", "\"$arkuszToken\"")
     }
 
     signingConfigs {

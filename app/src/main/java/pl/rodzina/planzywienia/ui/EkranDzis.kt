@@ -81,6 +81,7 @@ fun EkranDzis(
     onSesja: (String) -> Unit,
     onUstawienia: () -> Unit,
     onAktualizuj: () -> Unit = {},
+    onDodajUwage: (kotlinx.serialization.json.JsonObject) -> Unit = {},
 ) {
     val dane = stan.dane
     val plan = dane.planNa(dzien)
@@ -101,7 +102,7 @@ fun EkranDzis(
         .sortedBy { it.godz?.let { g -> pl.rodzina.planzywienia.work.Przypomnienia.normalizujGodzine(g) } ?: "99" }
     val sesjaDzis = plan?.sesje?.firstOrNull { it.data == dzien.toString() }
     var uwagaDo by remember { mutableStateOf<Posilek?>(null) }
-    uwagaDo?.let { p -> DialogUwagi(p, dzien, plan, stan) { uwagaDo = null } }
+    uwagaDo?.let { p -> DialogUwagi(p, dzien, plan, stan, onDodajUwage) { uwagaDo = null } }
 
     LazyColumn(
         Modifier.fillMaxSize(),

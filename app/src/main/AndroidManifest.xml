@@ -7,6 +7,10 @@
     <!-- Samoaktualizacja (od 1.0.8): instalacja nowej wersji pobranej z folderu „apk” na Dysku. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <!-- Minutniki kuchenne w tle (od 1.0.10): dokładny alarm. USE_EXACT_ALARM – Android 13+, SCHEDULE_EXACT_ALARM – 12–12L. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <!-- Android 11+: widoczność usług syntezy mowy (czytanie kroków, od 1.0.9) i aplikacji do wysyłania uwag. -->
     <queries>
@@ -40,6 +44,10 @@
 
         <receiver
             android:name=".work.InstalacjaReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".work.MinutnikReceiver"
             android:exported="false" />
     </application>
 </manifest>

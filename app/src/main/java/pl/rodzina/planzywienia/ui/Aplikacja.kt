@@ -52,6 +52,10 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import pl.rodzina.planzywienia.PlanViewModel
 import java.time.LocalDate
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.delay
 
 private data class Zakladka(val nazwa: String, val ikona: ImageVector)
 
@@ -90,6 +94,17 @@ fun AplikacjaPlan(vm: PlanViewModel) {
         }
     }
 
+    // Wspólne odhaczenia z arkusza: co minutę, gdy aplikacja jest na ekranie (od 1.0.10).
+    val wlasciciel = LocalLifecycleOwner.current
+    LaunchedEffect(wlasciciel) {
+        wlasciciel.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            while (true) {
+                delay(60_000)
+                vm.odswiezWspolne()
+            }
+        }
+    }
+
     val nakladka = przepis != null || sesja != null || ustawienia
     val kontekst = LocalContext.current
     // Baner / Ustawienia: zainstaluj nową wersję; bez zgody na instalowanie – otwórz ustawienia systemu.
@@ -109,7 +124,9 @@ fun AplikacjaPlan(vm: PlanViewModel) {
             }
         },
     ) { wciecia ->
-        Box(Modifier.fillMaxSize().padding(wciecia)) {
+        Column(Modifier.fillMaxSize().padding(wciecia)) {
+        PasekMinutnikow()
+        Box(Modifier.fillMaxSize()) {
             val p = przepis
             val s = sesja
             when {
@@ -135,6 +152,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                     when (zakladka) {
                         0 -> EkranDzis(
                             stan = stan,
+                            onDodajUwage = vm::dodajUwage,
                             dzien = LocalDate.parse(dzien),
                             onDzien = { dzien = it.toString() },
                             onOsoba = vm::ustawOsobe,
@@ -150,6 +168,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                     }
                 }
             }
+        }
         }
     }
 }

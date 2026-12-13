@@ -12,6 +12,15 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import pl.rodzina.planzywienia.work.Minutniki
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.runtime.collectAsState
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
@@ -158,29 +167,73 @@ fun Karta(modifier: Modifier = Modifier, ramka: Color? = null, content: @Composa
 }
 
 /** Przycisk-minutnik przy kroku z czasem. */
+/** Przycisk minutnika (od 1.0.10 działa w tle: alarm + powiadomienie, kilka naraz). */
 @Composable
-fun Minutnik(minuty: Int) {
-    var koniec by remember { mutableStateOf<Long?>(null) }
+fun Minutnik(minuty: Int, id: String, nazwa: String) {
+    val ctx = LocalContext.current
+    LaunchedEffect(Unit) { Minutniki.wczytaj(ctx) }
+    val lista by Minutniki.lista.collectAsState()
+    val m = lista.firstOrNull { it.id == id }
     var teraz by remember { mutableLongStateOf(System.currentTimeMillis()) }
-    LaunchedEffect(koniec) {
-        val k = koniec ?: return@LaunchedEffect
+    LaunchedEffect(m?.koniec) {
+        val k = m?.koniec ?: return@LaunchedEffect
         while (true) {
             teraz = System.currentTimeMillis()
             if (teraz >= k) break
             delay(500)
         }
     }
-    val k = koniec
     val napis = when {
-        k == null -> "$minuty:00"
-        teraz >= k -> "Koniec"
-        else -> {
-            val s = max(0L, (k - teraz) / 1000)
-            "%d:%02d".format(s / 60, s % 60)
-        }
+        m == null -> "$minuty:00"
+        teraz >= m.koniec -> "Koniec"
+        else -> pozostalo(m.koniec - teraz)
     }
-    OutlinedButton(onClick = { koniec = if (k == null) System.currentTimeMillis() + minuty * 60_000L else null }) {
+    val aktywny = m != null
+    OutlinedButton(
+        onClick = { if (m == null) Minutniki.start(ctx, id, nazwa, minuty) else Minutniki.stop(ctx, id) },
+        colors = if (aktywny) ButtonDefaults.outlinedButtonColors(containerColor = MaterialTheme.colorScheme.primaryContainer) else ButtonDefaults.outlinedButtonColors(),
+    ) {
         Text(napis, style = MaterialTheme.typography.labelLarge)
+    }
+}
+
+fun pozostalo(ms: Long): String {
+    val s = max(0L, ms / 1000)
+    return if (s >= 3600) "%d:%02d:%02d".format(s / 3600, s / 60 % 60, s % 60) else "%d:%02d".format(s / 60, s % 60)
+}
+
+/** Pasek trwających minutników – widoczny na każdym ekranie (od 1.0.10). */
+@Composable
+fun PasekMinutnikow() {
+    val ctx = LocalContext.current
+    LaunchedEffect(Unit) { Minutniki.wczytaj(ctx) }
+    val lista by Minutniki.lista.collectAsState()
+    if (lista.isEmpty()) return
+    var teraz by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    LaunchedEffect(lista) {
+        while (true) { teraz = System.currentTimeMillis(); delay(500) }
+    }
+    Row(
+        Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.primaryContainer)
+            .horizontalScroll(rememberScrollState()).padding(horizontal = 8.dp, vertical = 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        lista.forEach { m ->
+            val koniec = teraz >= m.koniec
+            Row(
+                Modifier.background(MaterialTheme.colorScheme.surface, RoundedCornerShape(16.dp))
+                    .padding(start = 10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    (if (koniec) "Koniec · " else pozostalo(m.koniec - teraz) + " · ") + m.nazwa.take(28),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = if (koniec) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
+                )
+                TextButton(onClick = { Minutniki.stop(ctx, m.id) }) { Text("✕") }
+            }
+        }
     }
 }
 

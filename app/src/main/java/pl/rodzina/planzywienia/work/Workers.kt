@@ -93,6 +93,8 @@ class SyncWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, 
             }
             Przypomnienia.zaplanuj(applicationContext)
             Aktualizacja.zaplanuj(applicationContext)
+            pobierzWspolnyStan(applicationContext)
+            WysylkaWorker.zaplanuj(applicationContext)
             Result.success()
         } catch (e: Exception) {
             Result.retry()
@@ -119,6 +121,49 @@ class ReminderWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(c
         Powiadomienia.pokaz(applicationContext, Powiadomienia.KANAL_PRZYPOMNIENIA,
             inputData.getInt("id", 2), tytul, tekst)
         return Result.success()
+    }
+}
+
+/**
+ * „Na jutro” (od 1.0.10): codziennie o 21:00 jedno powiadomienie do wszystkich (bez względu na osobę
+ * wybraną na telefonie) – co trzeba zrobić jutro i co jemy.
+ */
+class NaJutroWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, params) {
+    override suspend fun doWork(): Result {
+        val ctx = applicationContext
+        if (!Prefs(ctx).powiadomienia) return Result.success()
+        val snap = PlanRepository(ctx).loadLocal()
+        if (snap.demo) return Result.success()
+        val jutro = LocalDate.now().plusDays(if (LocalTime.now().hour >= 12) 1 else 0)
+        val tekst = NaJutro.tekst(snap, jutro) ?: return Result.success()
+        Powiadomienia.pokaz(ctx, Powiadomienia.KANAL_PRZYPOMNIENIA, 3,
+            "Na jutro – ${pl.rodzina.planzywienia.ui.dzienIData(jutro)}", tekst)
+        return Result.success()
+    }
+}
+
+object NaJutro {
+    const val GODZINA = 21
+
+    /** Treść powiadomienia; null, gdy w planie nic nie ma na ten dzień. */
+    fun tekst(snap: pl.rodzina.planzywienia.data.Snapshot, dzien: LocalDate): String? {
+        val d = snap.dzien(dzien) ?: return null
+        val linie = mutableListOf<String>()
+        val sesja = snap.planNa(dzien)?.sesje?.firstOrNull { it.data == dzien.toString() }
+        sesja?.let { linie += "Gotowanie: " + (it.tytul ?: "sesja") + (it.czasMin?.let { m -> " (~$m min)" } ?: "") }
+        d.czynnosci.sortedBy { it.godz?.let(Przypomnienia::normalizujGodzine) ?: "99" }.forEach { c ->
+            val kto = if (c.osoby.isEmpty()) "" else " (" + c.osoby.joinToString("/") + ")"
+            linie += "• " + (c.godz?.let { "$it " } ?: "") + c.tekst + kto
+        }
+        if (d.posilki.isNotEmpty()) {
+            val jedzenie = d.posilki.groupBy { it.typ }.map { (typ, lista) ->
+                val nazwy = lista.mapNotNull { p -> p.nazwa ?: p.przepisId?.let { snap.przepisy[it]?.nazwa } }.distinct()
+                pl.rodzina.planzywienia.ui.nazwaPosilku(typ) + ": " + nazwy.joinToString(" / ")
+            }
+            linie += "Jemy – " + jedzenie.joinToString("; ")
+        }
+        d.notatka?.takeIf { it.isNotBlank() }?.let { linie += it }
+        return linie.takeIf { it.isNotEmpty() }?.joinToString("\n")
     }
 }
 
@@ -152,6 +197,14 @@ object Przypomnienia {
                 wm.enqueueUniqueWork("rem_${d}_$i", ExistingWorkPolicy.REPLACE, req)
             }
         }
+        // „Na jutro” o 21:00 – do wszystkich.
+        val dzis21 = LocalDateTime.of(dzis, LocalTime.of(NaJutro.GODZINA, 0))
+        val nast = if (teraz.isBefore(dzis21)) dzis21 else dzis21.plusDays(1)
+        val req = OneTimeWorkRequestBuilder<NaJutroWorker>()
+            .setInitialDelay(Duration.between(teraz, nast).toMinutes().coerceAtLeast(0), TimeUnit.MINUTES)
+            .addTag(TAG)
+            .build()
+        wm.enqueueUniqueWork("na_jutro", ExistingWorkPolicy.REPLACE, req)
     }
 
     /** "6:00" → "06:00". */

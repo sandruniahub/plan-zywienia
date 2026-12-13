@@ -219,6 +219,12 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
                 Text(p.nazwa, style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onPrimary)
                 val pod = listOfNotNull(p.zrodlo, p.czasMin?.let { "$it min" }).joinToString(" · ")
                 if (pod.isNotBlank()) Text(pod, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onPrimary)
+                stan.oceny[p.id]?.let { o ->
+                    Text(
+                        "★ " + String.format(PL, "%.1f", o.srednia) + " · ocen rodziny: ${o.liczba}",
+                        style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onPrimary,
+                    )
+                }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.padding(top = 10.dp)) {
                     sesjaPartia?.first?.data?.let { d ->
                         runCatching { LocalDate.parse(d) }.getOrNull()?.let { Etykieta("GOTUJ: ${dzienIData(it)}".uppercase(PL), Plakietka(Color(0xFFC4552D), Color.White)) }
@@ -293,7 +299,7 @@ fun EkranPrzepis(stan: UiState, przepisId: String, partiaId: String?, onWstecz: 
                         textDecoration = if (ok) TextDecoration.LineThrough else null,
                         modifier = Modifier.weight(1f),
                     )
-                    k.min?.let { Spacer(Modifier.width(8.dp)); Minutnik(it) }
+                    k.min?.let { Spacer(Modifier.width(8.dp)); Minutnik(it, "krok|${p.id}|${partiaId ?: "-"}|$i", "${p.nazwa} – krok ${i + 1}") }
                 }
             }
         }
@@ -404,7 +410,7 @@ fun EkranSesja(stan: UiState, data: String, onWstecz: () -> Unit, onPrzepis: (St
                         textDecoration = if (ok) TextDecoration.LineThrough else null,
                         modifier = Modifier.weight(1f),
                     )
-                    k.min?.let { Spacer(Modifier.width(8.dp)); Minutnik(it) }
+                    k.min?.let { Spacer(Modifier.width(8.dp)); Minutnik(it, "ses|${sesja.data}|${k.nr}", "Gotowanie – krok ${k.nr}") }
                 }
             }
         }
