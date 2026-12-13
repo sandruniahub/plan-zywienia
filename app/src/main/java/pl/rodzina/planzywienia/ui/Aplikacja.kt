@@ -141,6 +141,7 @@ fun AplikacjaPlan(vm: PlanViewModel) {
                     onOsoba = vm::ustawOsobe,
                     onPowiadomienia = vm::ustawPowiadomienia,
                     onMotyw = vm::ustawMotyw,
+                    onEkran = vm::ustawEkran,
                     onAktualizuj = aktualizuj,
                     onSynchronizuj = { vm.odswiez() },
                 )

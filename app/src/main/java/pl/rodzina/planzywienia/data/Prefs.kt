@@ -16,6 +16,11 @@ class Prefs(context: Context) {
         get() = sp.getString("motyw", "auto") ?: "auto"
         set(v) = sp.edit().putString("motyw", v).apply()
 
+    /** Ekran nie gaśnie, gdy aplikacja jest na wierzchu (od 1.0.11). */
+    var ekranWlaczony: Boolean
+        get() = sp.getBoolean("ekran_wlaczony", false)
+        set(v) = sp.edit().putBoolean("ekran_wlaczony", v).apply()
+
     var powiadomienia: Boolean
         get() = sp.getBoolean("powiadomienia", true)
         set(v) = sp.edit().putBoolean("powiadomienia", v).apply()

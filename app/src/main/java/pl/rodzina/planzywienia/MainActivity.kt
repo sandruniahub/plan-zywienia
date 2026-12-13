@@ -8,6 +8,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.SideEffect
+import android.view.WindowManager
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import pl.rodzina.planzywienia.ui.AplikacjaPlan
 import pl.rodzina.planzywienia.ui.PlanTheme
@@ -25,6 +27,11 @@ class MainActivity : ComponentActivity() {
         }
         setContent {
             val stan by vm.stan.collectAsStateWithLifecycle()
+            // Ustawienie „Ekran nie gaśnie” (od 1.0.11) – flaga okna działa tylko, gdy aplikacja jest na wierzchu.
+            SideEffect {
+                if (stan.ekranWlaczony) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                else window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+            }
             PlanTheme(motyw = stan.motyw) {
                 AplikacjaPlan(vm)
             }

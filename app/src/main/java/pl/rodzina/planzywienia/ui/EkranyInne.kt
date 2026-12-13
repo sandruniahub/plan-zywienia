@@ -103,6 +103,7 @@ fun EkranUstawienia(
     onOsoba: (String) -> Unit,
     onPowiadomienia: (Boolean) -> Unit,
     onMotyw: (String) -> Unit,
+    onEkran: (Boolean) -> Unit,
     onSynchronizuj: () -> Unit,
     onAktualizuj: () -> Unit = {},
 ) {
@@ -131,6 +132,17 @@ fun EkranUstawienia(
             "Automatyczny – jak ustawienia telefonu.",
             style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
         )
+        HorizontalDivider()
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text("Ekran nie gaśnie", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Gdy aplikacja jest otwarta. Wyłączone: ekran nie gaśnie tylko w trybie gotowania i w sesji. Zużywa więcej baterii.",
+                    style = MaterialTheme.typography.bodySmall, color = a.tekstPomocniczy,
+                )
+            }
+            Switch(checked = stan.ekranWlaczony, onCheckedChange = onEkran)
+        }
         HorizontalDivider()
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {

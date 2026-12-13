@@ -29,6 +29,7 @@ data class UiState(
     val ostatniaSynchronizacja: Long = 0L,
     val powiadomienia: Boolean = true,
     val motyw: String = "auto",
+    val ekranWlaczony: Boolean = false,
     /** Średnie oceny przepisów z arkusza (od 1.0.10). */
     val oceny: Map<String, Ocena> = emptyMap(),
 )
@@ -46,6 +47,7 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
             ostatniaSynchronizacja = prefs.ostatniaSynchronizacja,
             powiadomienia = prefs.powiadomienia,
             motyw = prefs.motyw,
+            ekranWlaczony = prefs.ekranWlaczony,
             oceny = LokalnyArkusz(app).oceny(),
         )
     )
@@ -130,6 +132,11 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
         prefs.powiadomienia = wl
         _stan.update { it.copy(powiadomienia = wl) }
         Przypomnienia.zaplanuj(getApplication())
+    }
+
+    fun ustawEkran(wl: Boolean) {
+        prefs.ekranWlaczony = wl
+        _stan.update { it.copy(ekranWlaczony = wl) }
     }
 
     fun ustawMotyw(m: String) {
